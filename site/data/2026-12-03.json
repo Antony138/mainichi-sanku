@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-03",
+ "scenario": {
+  "title_ja": "カメラを売る（査定をお願いする）",
+  "title_cn": "卖相机①：请店里估价",
+  "desc": "去二手相机店卖相机：请店员估价，说明配件和成色",
+  "tip": "卖给店里＝買取（かいとり）；估价＝査定（さてい）；配件＝付属品，原包装盒＝元箱；店员问「気になるところ」＝有没有划痕、毛病"
+ },
+ "lines": [
+  {
+   "speaker": "客",
+   "ja": "すみません、カメラを売りたいんですが、査定をお願いできますか？",
+   "ruby": "すみません、カメラを<ruby>売<rt>う</rt></ruby>りたいんですが、<ruby>査定<rt>さてい</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いできますか？",
+   "en": "Excuse me, I'd like to sell a camera. Could you appraise it for me?",
+   "cn": "不好意思，我想卖相机，能帮我估个价吗？",
+   "ja_audio": "audio/2026-12-03/ja1.mp3?g=1796232102",
+   "en_audio": "audio/2026-12-03/en1.mp3?g=1796232102"
+  },
+  {
+   "speaker": "店員",
+   "ja": "かしこまりました。付属品はございますか？",
+   "ruby": "かしこまりました。<ruby>付属品<rt>ふぞくひん</rt></ruby>はございますか？",
+   "en": "Certainly. Does it come with any accessories?",
+   "cn": "好的。有配件吗？",
+   "ja_audio": "audio/2026-12-03/ja2.mp3?g=1796232102",
+   "en_audio": "audio/2026-12-03/en2.mp3?g=1796232102"
+  },
+  {
+   "speaker": "客",
+   "ja": "元箱と充電器、予備のバッテリーがあります。",
+   "ruby": "<ruby>元箱<rt>もとばこ</rt></ruby>と<ruby>充電器<rt>じゅうでんき</rt></ruby>、<ruby>予備<rt>よび</rt></ruby>のバッテリーがあります。",
+   "en": "I have the original box, the charger, and a spare battery.",
+   "cn": "有原包装盒、充电器，还有一块备用电池。",
+   "ja_audio": "audio/2026-12-03/ja3.mp3?g=1796232102",
+   "en_audio": "audio/2026-12-03/en3.mp3?g=1796232102"
+  },
+  {
+   "speaker": "店員",
+   "ja": "傷や不具合など、気になるところはありますか？",
+   "ruby": "<ruby>傷<rt>きず</rt></ruby>や<ruby>不具合<rt>ふぐあい</rt></ruby>など、<ruby>気<rt>き</rt></ruby>になるところはありますか？",
+   "en": "Are there any scratches or problems we should know about?",
+   "cn": "有没有划痕、故障之类需要说明的地方？",
+   "ja_audio": "audio/2026-12-03/ja4.mp3?g=1796232102",
+   "en_audio": "audio/2026-12-03/en4.mp3?g=1796232102"
+  },
+  {
+   "speaker": "客",
+   "ja": "底に小さな傷がありますが、動作は問題ありません。",
+   "ruby": "<ruby>底<rt>そこ</rt></ruby>に<ruby>小<rt>ちい</rt></ruby>さな<ruby>傷<rt>きず</rt></ruby>がありますが、<ruby>動作<rt>どうさ</rt></ruby>は<ruby>問題<rt>もんだい</rt></ruby>ありません。",
+   "en": "There's a small scratch on the bottom, but it works fine.",
+   "cn": "底部有一道小划痕，但功能都正常。",
+   "ja_audio": "audio/2026-12-03/ja5.mp3?g=1796232102",
+   "en_audio": "audio/2026-12-03/en5.mp3?g=1796232102"
+  },
+  {
+   "speaker": "店員",
+   "ja": "ありがとうございます。査定に三十分ほどかかりますが、よろしいですか？",
+   "ruby": "ありがとうございます。<ruby>査定<rt>さてい</rt></ruby>に<ruby>三十分<rt>さんじゅっぷん</rt></ruby>ほどかかりますが、よろしいですか？",
+   "en": "Thank you. The appraisal will take about thirty minutes. Is that all right?",
+   "cn": "谢谢。估价大概要三十分钟，可以吗？",
+   "ja_audio": "audio/2026-12-03/ja6.mp3?g=1796232102",
+   "en_audio": "audio/2026-12-03/en6.mp3?g=1796232102"
+  },
+  {
+   "speaker": "客",
+   "ja": "はい。じゃあ、店内を見ながら待っています。",
+   "ruby": "はい。じゃあ、<ruby>店内<rt>てんない</rt></ruby>を<ruby>見<rt>み</rt></ruby>ながら<ruby>待<rt>ま</rt></ruby>っています。",
+   "en": "Sure. I'll look around the store while I wait.",
+   "cn": "好的。那我在店里边逛边等。",
+   "ja_audio": "audio/2026-12-03/ja7.mp3?g=1796232102",
+   "en_audio": "audio/2026-12-03/en7.mp3?g=1796232102"
+  }
+ ]
+}
