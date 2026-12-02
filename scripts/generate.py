@@ -6,8 +6,9 @@
   python scripts/generate.py --force    # 强制重新生成今天
   python scripts/generate.py 2026-07-12 # 生成指定日期（补数据用）
 
-选场景：corpus.json 的 lessons（用上课学过的语法写的场景）优先，每个出一次；
-都出过了就按 days 轮换。已学内容清单在 site/learned.json，页面据此高亮。
+选场景：还没出过的场景优先，按顺序每个出一次——先 lessons（用上课学过的语法写的场景），
+再 days 里新追加的；都出过了就按日期轮换 days（跳过最近 RECENT_DAYS 天出过的）。
+已学内容清单在 site/learned.json，页面据此高亮。
 """
 import asyncio
 import json
@@ -25,6 +26,7 @@ SITE = ROOT / "site"
 JA_VOICES = ["ja-JP-NanamiNeural", "ja-JP-KeitaNeural"]
 EN_VOICES = ["en-US-JennyNeural", "en-US-GuyNeural"]
 JST = timezone(timedelta(hours=9))
+RECENT_DAYS = 14   # 轮换时跳过最近这么多天里出过的场景：往 days 加了新场景、轮换错位时不会马上重复
 
 
 def target_date() -> date:
@@ -59,27 +61,36 @@ def load_learned() -> list[tuple[str, "re.Pattern[str]"]]:
     return out
 
 
-def pick_day(corpus: dict, today: date, data_dir: Path) -> dict:
-    """lessons 里还没出过的场景优先（按顺序，每个一次），否则按日期轮换 days。
+def last_shown(data_dir: Path, today: date) -> dict[str, str]:
+    """今天之前每个场景最后一次出现的日期 {title_ja: "YYYY-MM-DD"}。
 
-    「出过」= 今天之前的某天 data 文件用过同名场景；不看今天自己，
-    所以 --force 重新生成今天会选回同一个场景。
+    不看今天自己，所以 --force 重新生成今天会选回同一个场景。
     """
-    lessons = corpus.get("lessons", [])
-    if lessons:
-        used = set()
-        for p in data_dir.glob("????-??-??.json"):
-            if p.stem >= today.isoformat():
-                continue
-            sc = json.loads(p.read_text(encoding="utf-8")).get("scenario")
-            if sc:
-                used.add(sc.get("title_ja"))
-        for d in lessons:
-            if d["scenario"]["title_ja"] not in used:
-                return d
-    start = date.fromisoformat(corpus["start"])
+    last: dict[str, str] = {}
+    for p in data_dir.glob("????-??-??.json"):
+        if p.stem >= today.isoformat():
+            continue
+        sc = json.loads(p.read_text(encoding="utf-8")).get("scenario")
+        if sc and p.stem > last.get(sc.get("title_ja"), ""):
+            last[sc["title_ja"]] = p.stem
+    return last
+
+
+def pick_day(corpus: dict, today: date, data_dir: Path) -> dict:
+    """1. 还没出过的场景优先，按顺序每个一次：先 lessons，再 days 里新加的；
+    2. 都出过了就按日期轮换 days，跳过最近 RECENT_DAYS 天里出过的。"""
+    last = last_shown(data_dir, today)
+    for d in corpus.get("lessons", []) + corpus["days"]:
+        if d["scenario"]["title_ja"] not in last:
+            return d
     days = corpus["days"]
-    return days[(today - start).days % len(days)]
+    i = (today - date.fromisoformat(corpus["start"])).days % len(days)
+    cutoff = (today - timedelta(days=RECENT_DAYS)).isoformat()
+    for k in range(len(days)):
+        d = days[(i + k) % len(days)]
+        if last.get(d["scenario"]["title_ja"], "") < cutoff:
+            return d
+    return days[i]
 
 
 async def synth(text: str, voice: str, out: Path, retries: int = 3) -> None:
