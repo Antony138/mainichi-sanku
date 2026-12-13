@@ -2,7 +2,7 @@
 
 每天早上 6:00（JST）自动更新**一个实用场景的日语对话**（约 6 句，日・英・中对照），网页逐句点读（点哪句读哪句，日语英语都能点），支持整段连播、循环、慢速、盲听模式、间隔复习、WIP 收藏，可离线。
 
-**网页**: https://antony138.github.io/mainichi-sanku/
+**网页**: https://antony.jp/japanese/ （GitHub Pages 原地址 https://antony138.github.io/mainichi-sanku/ 同样可用，内容完全一样）
 
 手机用法：Safari/Chrome 打开 → 分享 → **添加到主屏幕**，以后点图标秒开。
 
@@ -77,3 +77,15 @@ GitHub Actions (每天 21:00 UTC = 6:00 JST)
 ## 成本
 
 全部免费：GitHub Actions（公开仓库免费）+ GitHub Pages + edge-tts（微软 Edge 朗读接口，无需 API key）。
+
+
+## 域名：antony.jp/japanese
+
+站点本身仍由 GitHub Pages 托管，每天的生成和发布流程不变。`antony.jp/japanese` 是 antony.jp 的 CloudFront 分发（`E1M0WS355XXV2G`）上加的一条路由，和 `antony.jp/news`（daily-brief 仓库）是同一种做法：
+
+- 源站：已有的 `gh-pages-daily-brief`（`antony138.github.io`），不新建。
+- 两条 behavior：`/japanese` 和 `/japanese/*` → 这个源站，挂 CloudFront Function `antony-jp-japanese-rewrite`（源码在 `infra/cf-japanese-rewrite.js`）。它把 `/japanese` 301 到 `/japanese/`，其余把 `/japanese/…` 改写成 `/mainichi-sanku/…`。
+- 缓存跟随 GitHub Pages 的 `max-age=600`：每天 6:00 出新场景后，antony.jp/japanese 最多晚 10 分钟看到。
+- WIP 收藏存在浏览器 `localStorage`，按域名分开：antony.jp 和 github.io 两个地址各存各的。
+- 改函数：`aws cloudfront update-function` + `publish-function`（本机 profile `antony-jp`）。
+- 撤掉：从分发里删这两条 behavior，再删函数。源站 `/news` 还在用，别删。
