@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-04",
+ "scenario": {
+  "title_ja": "カメラを売る（査定額と手続き）",
+  "title_cn": "卖相机②：听报价、还价、办手续",
+  "desc": "估价出来后听报价，客气地还价，成交后出示身份证件、填表",
+  "tip": "还价用「もう少し何とかなりませんか」，客气又常用；网上写的买取价多是「上限価格」（成色最好时的最高价）；卖二手必须出示身份证件（本人確認書類），在留卡可以"
+ },
+ "lines": [
+  {
+   "speaker": "店員",
+   "ja": "お待たせしました。査定額は、ボディとレンズ合わせて八万二千円です。",
+   "ruby": "お<ruby>待<rt>ま</rt></ruby>たせしました。<ruby>査定額<rt>さていがく</rt></ruby>は、ボディとレンズ<ruby>合<rt>あ</rt></ruby>わせて<ruby>八万二千円<rt>はちまんにせんえん</rt></ruby>です。",
+   "en": "Sorry to keep you waiting. For the body and lens together, we can offer 82,000 yen.",
+   "cn": "让您久等了。机身加镜头一共估价八万二千日元。",
+   "ja_audio": "audio/2026-12-04/ja1.mp3?g=1796332192",
+   "en_audio": "audio/2026-12-04/en1.mp3?g=1796332192"
+  },
+  {
+   "speaker": "客",
+   "ja": "ネットでは九万円ぐらいと書いてあったんですが…。",
+   "ruby": "ネットでは<ruby>九万円<rt>きゅうまんえん</rt></ruby>ぐらいと<ruby>書<rt>か</rt></ruby>いてあったんですが…。",
+   "en": "Your website said around 90,000 yen, though...",
+   "cn": "网上写的是九万日元左右……",
+   "ja_audio": "audio/2026-12-04/ja2.mp3?g=1796332192",
+   "en_audio": "audio/2026-12-04/en2.mp3?g=1796332192"
+  },
+  {
+   "speaker": "店員",
+   "ja": "そちらは、状態が一番いい場合の上限価格なんです。",
+   "ruby": "そちらは、<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>いい<ruby>場合<rt>ばあい</rt></ruby>の<ruby>上限価格<rt>じょうげんかかく</rt></ruby>なんです。",
+   "en": "That's the maximum price, for items in the best condition.",
+   "cn": "那是成色最好时的最高价。",
+   "ja_audio": "audio/2026-12-04/ja3.mp3?g=1796332192",
+   "en_audio": "audio/2026-12-04/en3.mp3?g=1796332192"
+  },
+  {
+   "speaker": "客",
+   "ja": "そうですか。もう少し何とかなりませんか？",
+   "ruby": "そうですか。もう<ruby>少<rt>すこ</rt></ruby>し<ruby>何<rt>なん</rt></ruby>とかなりませんか？",
+   "en": "I see. Is there any way you could do a little better?",
+   "cn": "这样啊。能不能再高一点？",
+   "ja_audio": "audio/2026-12-04/ja4.mp3?g=1796332192",
+   "en_audio": "audio/2026-12-04/en4.mp3?g=1796332192"
+  },
+  {
+   "speaker": "店員",
+   "ja": "では、八万五千円でいかがでしょうか。",
+   "ruby": "では、<ruby>八万五千円<rt>はちまんごせんえん</rt></ruby>でいかがでしょうか。",
+   "en": "In that case, how about 85,000 yen?",
+   "cn": "那八万五千日元怎么样？",
+   "ja_audio": "audio/2026-12-04/ja5.mp3?g=1796332192",
+   "en_audio": "audio/2026-12-04/en5.mp3?g=1796332192"
+  },
+  {
+   "speaker": "客",
+   "ja": "じゃあ、それでお願いします。身分証は在留カードでいいですか？",
+   "ruby": "じゃあ、それでお<ruby>願<rt>ねが</rt></ruby>いします。<ruby>身分証<rt>みぶんしょう</rt></ruby>は<ruby>在留<rt>ざいりゅう</rt></ruby>カードでいいですか？",
+   "en": "Okay, let's go with that. Is my residence card okay as ID?",
+   "cn": "那就这样吧。身份证件用在留卡可以吗？",
+   "ja_audio": "audio/2026-12-04/ja6.mp3?g=1796332192",
+   "en_audio": "audio/2026-12-04/en6.mp3?g=1796332192"
+  },
+  {
+   "speaker": "店員",
+   "ja": "はい、大丈夫です。こちらの用紙にご記入ください。",
+   "ruby": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。こちらの<ruby>用紙<rt>ようし</rt></ruby>にご<ruby>記入<rt>きにゅう</rt></ruby>ください。",
+   "en": "Yes, that's fine. Please fill out this form.",
+   "cn": "可以的。请填一下这张表。",
+   "ja_audio": "audio/2026-12-04/ja7.mp3?g=1796332192",
+   "en_audio": "audio/2026-12-04/en7.mp3?g=1796332192"
+  }
+ ]
+}

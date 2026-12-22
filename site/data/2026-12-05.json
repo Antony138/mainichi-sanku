@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-05",
+ "scenario": {
+  "title_ja": "友達とゴルフ",
+  "title_cn": "和朋友打高尔夫",
+  "desc": "和朋友在球场打球：夸好球、球掉进水里怎么办、约下次",
+  "tip": "好球＝ナイスショット；球掉水里＝池ポチャ（口语）；打一场＝（コースを）回る；日本的球场打完前九洞（ハーフ）一般先吃午饭"
+ },
+ "lines": [
+  {
+   "speaker": "友達",
+   "ja": "ナイスショット！まっすぐ飛びましたね。",
+   "ruby": "ナイスショット！まっすぐ<ruby>飛<rt>と</rt></ruby>びましたね。",
+   "en": "Nice shot! That went straight.",
+   "cn": "好球！打得真直。",
+   "ja_audio": "audio/2026-12-05/ja1.mp3?g=1796418467",
+   "en_audio": "audio/2026-12-05/en1.mp3?g=1796418467"
+  },
+  {
+   "speaker": "自分",
+   "ja": "ありがとうございます。今日は調子がいいみたいです。",
+   "ruby": "ありがとうございます。<ruby>今日<rt>きょう</rt></ruby>は<ruby>調子<rt>ちょうし</rt></ruby>がいいみたいです。",
+   "en": "Thanks. I seem to be playing well today.",
+   "cn": "谢谢。今天状态好像不错。",
+   "ja_audio": "audio/2026-12-05/ja2.mp3?g=1796418467",
+   "en_audio": "audio/2026-12-05/en2.mp3?g=1796418467"
+  },
+  {
+   "speaker": "友達",
+   "ja": "次のホールは池越えなので、気をつけてくださいね。",
+   "ruby": "<ruby>次<rt>つぎ</rt></ruby>のホールは<ruby>池越<rt>いけご</rt></ruby>えなので、<ruby>気<rt>き</rt></ruby>をつけてくださいね。",
+   "en": "You have to carry the water on the next hole, so be careful.",
+   "cn": "下一洞要打过水塘，小心点哦。",
+   "ja_audio": "audio/2026-12-05/ja3.mp3?g=1796418467",
+   "en_audio": "audio/2026-12-05/en3.mp3?g=1796418467"
+  },
+  {
+   "speaker": "自分",
+   "ja": "あっ、池ポチャです…。どこから打てばいいですか？",
+   "ruby": "あっ、<ruby>池<rt>いけ</rt></ruby>ポチャです…。どこから<ruby>打<rt>う</rt></ruby>てばいいですか？",
+   "en": "Oh no, it went in the water... Where should I hit from?",
+   "cn": "啊，掉水里了……我该从哪儿打？",
+   "ja_audio": "audio/2026-12-05/ja4.mp3?g=1796418467",
+   "en_audio": "audio/2026-12-05/en4.mp3?g=1796418467"
+  },
+  {
+   "speaker": "友達",
+   "ja": "池の手前にドロップして、一打罰で打ってください。",
+   "ruby": "<ruby>池<rt>いけ</rt></ruby>の<ruby>手前<rt>てまえ</rt></ruby>にドロップして、<ruby>一打罰<rt>いちだばつ</rt></ruby>で<ruby>打<rt>う</rt></ruby>ってください。",
+   "en": "Drop a ball on this side of the water and play it with a one-stroke penalty.",
+   "cn": "在水塘这边抛个球，罚一杆接着打。",
+   "ja_audio": "audio/2026-12-05/ja5.mp3?g=1796418467",
+   "en_audio": "audio/2026-12-05/en5.mp3?g=1796418467"
+  },
+  {
+   "speaker": "自分",
+   "ja": "分かりました。このハーフが終わったら、お昼にしましょう。",
+   "ruby": "<ruby>分<rt>わ</rt></ruby>かりました。このハーフが<ruby>終<rt>お</rt></ruby>わったら、お<ruby>昼<rt>ひる</rt></ruby>にしましょう。",
+   "en": "Got it. Let's break for lunch after this nine.",
+   "cn": "好的。打完这九洞，我们去吃午饭吧。",
+   "ja_audio": "audio/2026-12-05/ja6.mp3?g=1796418467",
+   "en_audio": "audio/2026-12-05/en6.mp3?g=1796418467"
+  },
+  {
+   "speaker": "友達",
+   "ja": "いいですね。来月も都合がよければ、また一緒に回りましょう。",
+   "ruby": "いいですね。<ruby>来月<rt>らいげつ</rt></ruby>も<ruby>都合<rt>つごう</rt></ruby>がよければ、また<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>回<rt>まわ</rt></ruby>りましょう。",
+   "en": "Sounds good. If it works for you, let's play another round next month.",
+   "cn": "好啊。下个月方便的话，再一起打一场吧。",
+   "ja_audio": "audio/2026-12-05/ja7.mp3?g=1796418467",
+   "en_audio": "audio/2026-12-05/en7.mp3?g=1796418467"
+  }
+ ]
+}

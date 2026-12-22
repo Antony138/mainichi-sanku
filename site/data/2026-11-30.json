@@ -1,0 +1,75 @@
+{
+ "date": "2026-11-30",
+ "scenario": {
+  "title_ja": "週末の予定を立てる",
+  "title_cn": "商量周末出游",
+  "desc": "朋友约周末去镰仓，按天气商量去哪天、做什么",
+  "tip": "名词／な形容词＋なら（暇なら・雨なら）；い形容词去い＋ければ（寒ければ）；否定 高くない → 高くなければ",
+  "learned_from": "italki 11/26 · 11/19"
+ },
+ "lines": [
+  {
+   "speaker": "友達",
+   "ja": "週末、暇なら一緒に鎌倉に行きませんか？",
+   "ruby": "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>暇<rt>ひま</rt></ruby>なら<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>鎌倉<rt>かまくら</rt></ruby>に<ruby>行<rt>い</rt></ruby>きませんか？",
+   "en": "If you're free this weekend, want to go to Kamakura together?",
+   "cn": "周末有空的话，要不要一起去镰仓？",
+   "ja_audio": "audio/2026-11-30/ja1.mp3?g=1795986448",
+   "en_audio": "audio/2026-11-30/en1.mp3?g=1795986448"
+  },
+  {
+   "speaker": "自分",
+   "ja": "いいですね、是非行きたいです。でも、天気はどうですか？",
+   "ruby": "いいですね、<ruby>是非<rt>ぜひ</rt></ruby><ruby>行<rt>い</rt></ruby>きたいです。でも、<ruby>天気<rt>てんき</rt></ruby>はどうですか？",
+   "en": "Sounds great, I'd love to go. But how's the weather looking?",
+   "cn": "好啊，我很想去。不过天气怎么样？",
+   "ja_audio": "audio/2026-11-30/ja2.mp3?g=1795986448",
+   "en_audio": "audio/2026-11-30/en2.mp3?g=1795986448"
+  },
+  {
+   "speaker": "友達",
+   "ja": "土曜日は雨みたいです。雨なら、日曜日にしましょう。",
+   "ruby": "<ruby>土曜日<rt>どようび</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>みたいです。<ruby>雨<rt>あめ</rt></ruby>なら、<ruby>日曜日<rt>にちようび</rt></ruby>にしましょう。",
+   "en": "It looks like rain on Saturday. If it rains, let's go on Sunday.",
+   "cn": "周六好像有雨。下雨的话就改周日吧。",
+   "ja_audio": "audio/2026-11-30/ja3.mp3?g=1795986448",
+   "en_audio": "audio/2026-11-30/en3.mp3?g=1795986448"
+  },
+  {
+   "speaker": "自分",
+   "ja": "日曜日も寒ければ、どうしますか？",
+   "ruby": "<ruby>日曜日<rt>にちようび</rt></ruby>も<ruby>寒<rt>さむ</rt></ruby>ければ、どうしますか？",
+   "en": "And if Sunday is cold too, what should we do?",
+   "cn": "如果周日也很冷，怎么办？",
+   "ja_audio": "audio/2026-11-30/ja4.mp3?g=1795986448",
+   "en_audio": "audio/2026-11-30/en4.mp3?g=1795986448"
+  },
+  {
+   "speaker": "友達",
+   "ja": "寒ければ、お寺を見て、温かいものを食べましょう。",
+   "ruby": "<ruby>寒<rt>さむ</rt></ruby>ければ、お<ruby>寺<rt>てら</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>温<rt>あたた</rt></ruby>かいものを<ruby>食<rt>た</rt></ruby>べましょう。",
+   "en": "If it's cold, let's see the temples and eat something warm.",
+   "cn": "冷的话，就看看寺庙，吃点热乎的。",
+   "ja_audio": "audio/2026-11-30/ja5.mp3?g=1795986448",
+   "en_audio": "audio/2026-11-30/en5.mp3?g=1795986448"
+  },
+  {
+   "speaker": "自分",
+   "ja": "電車代はどのくらいですか？あまり高くなければいいんですが。",
+   "ruby": "<ruby>電車代<rt>でんしゃだい</rt></ruby>はどのくらいですか？あまり<ruby>高<rt>たか</rt></ruby>くなければいいんですが。",
+   "en": "How much is the train fare? I hope it's not too expensive.",
+   "cn": "电车费大概多少？不太贵就好。",
+   "ja_audio": "audio/2026-11-30/ja6.mp3?g=1795986448",
+   "en_audio": "audio/2026-11-30/en6.mp3?g=1795986448"
+  },
+  {
+   "speaker": "友達",
+   "ja": "新宿から片道千円ぐらいですよ。早く出なければ混むので、八時に駅で会いましょう。",
+   "ruby": "<ruby>新宿<rt>しんじゅく</rt></ruby>から<ruby>片道<rt>かたみち</rt></ruby><ruby>千円<rt>せんえん</rt></ruby>ぐらいですよ。<ruby>早<rt>はや</rt></ruby>く<ruby>出<rt>で</rt></ruby>なければ<ruby>混<rt>こ</rt></ruby>むので、<ruby>八時<rt>はちじ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>で<ruby>会<rt>あ</rt></ruby>いましょう。",
+   "en": "It's about 1,000 yen one way from Shinjuku. If we don't leave early it gets crowded, so let's meet at the station at eight.",
+   "cn": "从新宿单程一千日元左右。不早点出发的话人会很多，八点在车站见吧。",
+   "ja_audio": "audio/2026-11-30/ja7.mp3?g=1795986448",
+   "en_audio": "audio/2026-11-30/en7.mp3?g=1795986448"
+  }
+ ]
+}
