@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-23",
+ "scenario": {
+  "title_ja": "新しい職場で自己紹介",
+  "title_cn": "入职第一天自我介绍",
+  "desc": "第一天到新公司，在早会上向团队做自我介绍，同事回应并带你熟悉环境",
+  "tip": "「本日からお世話になります」是入职第一句的固定说法；结尾用「よろしくお願いいたします」"
+ },
+ "lines": [
+  {
+   "speaker": "新人",
+   "ja": "本日からお世話になります、王と申します。",
+   "ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>からお<ruby>世話<rt>せわ</rt></ruby>になります、<ruby>王<rt>おう</rt></ruby>と<ruby>申<rt>もう</rt></ruby>します。",
+   "en": "I'm Wang, joining the team from today.",
+   "cn": "从今天起请多关照，我姓王。",
+   "ja_audio": "audio/2026-12-23/ja1.mp3?g=1797969611",
+   "en_audio": "audio/2026-12-23/en1.mp3?g=1797969611"
+  },
+  {
+   "speaker": "新人",
+   "ja": "前職ではアプリの開発をしていました。",
+   "ruby": "<ruby>前職<rt>ぜんしょく</rt></ruby>ではアプリの<ruby>開発<rt>かいはつ</rt></ruby>をしていました。",
+   "en": "I was developing apps at my previous job.",
+   "cn": "之前的工作是做 App 开发。",
+   "ja_audio": "audio/2026-12-23/ja2.mp3?g=1797969611",
+   "en_audio": "audio/2026-12-23/en2.mp3?g=1797969611"
+  },
+  {
+   "speaker": "新人",
+   "ja": "早く慣れるよう頑張りますので、よろしくお願いいたします。",
+   "ruby": "<ruby>早<rt>はや</rt></ruby>く<ruby>慣<rt>な</rt></ruby>れるよう<ruby>頑張<rt>がんば</rt></ruby>りますので、よろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+   "en": "I'll do my best to get up to speed quickly. Nice to meet you all.",
+   "cn": "我会努力尽快适应，请多多指教。",
+   "ja_audio": "audio/2026-12-23/ja3.mp3?g=1797969611",
+   "en_audio": "audio/2026-12-23/en3.mp3?g=1797969611"
+  },
+  {
+   "speaker": "先輩",
+   "ja": "こちらこそ、よろしくお願いします。分からないことは何でも聞いてくださいね。",
+   "ruby": "こちらこそ、よろしくお<ruby>願<rt>ねが</rt></ruby>いします。<ruby>分<rt>わ</rt></ruby>からないことは<ruby>何<rt>なん</rt></ruby>でも<ruby>聞<rt>き</rt></ruby>いてくださいね。",
+   "en": "Likewise. Feel free to ask me anything you're not sure about.",
+   "cn": "彼此彼此。有不懂的尽管问。",
+   "ja_audio": "audio/2026-12-23/ja4.mp3?g=1797969611",
+   "en_audio": "audio/2026-12-23/en4.mp3?g=1797969611"
+  },
+  {
+   "speaker": "新人",
+   "ja": "ありがとうございます。席はどちらでしょうか。",
+   "ruby": "ありがとうございます。<ruby>席<rt>せき</rt></ruby>はどちらでしょうか。",
+   "en": "Thank you. Where is my desk?",
+   "cn": "谢谢。我的座位在哪里？",
+   "ja_audio": "audio/2026-12-23/ja5.mp3?g=1797969611",
+   "en_audio": "audio/2026-12-23/en5.mp3?g=1797969611"
+  },
+  {
+   "speaker": "先輩",
+   "ja": "窓側のあの席です。後でオフィスを案内しますね。",
+   "ruby": "<ruby>窓側<rt>まどがわ</rt></ruby>のあの<ruby>席<rt>せき</rt></ruby>です。<ruby>後<rt>あと</rt></ruby>でオフィスを<ruby>案内<rt>あんない</rt></ruby>しますね。",
+   "en": "It's that one by the window. I'll show you around the office later.",
+   "cn": "靠窗的那个位子。待会儿带你转转办公室。",
+   "ja_audio": "audio/2026-12-23/ja6.mp3?g=1797969611",
+   "en_audio": "audio/2026-12-23/en6.mp3?g=1797969611"
+  }
+ ]
+}
