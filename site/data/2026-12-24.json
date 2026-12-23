@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-24",
+ "scenario": {
+  "title_ja": "上司に進捗を報告",
+  "title_cn": "向上司汇报进度",
+  "desc": "上司问起任务进展，你说明完成情况、遇到的问题和预计完成时间",
+  "tip": "汇报先说结论：「〜まで終わっています」；有问题用「一点、ご相談があります」开头"
+ },
+ "lines": [
+  {
+   "speaker": "上司",
+   "ja": "例の件、進み具合はどうですか。",
+   "ruby": "<ruby>例<rt>れい</rt></ruby>の<ruby>件<rt>けん</rt></ruby>、<ruby>進<rt>すす</rt></ruby>み<ruby>具合<rt>ぐあい</rt></ruby>はどうですか。",
+   "en": "How is that task coming along?",
+   "cn": "那件事进展得怎么样了？",
+   "ja_audio": "audio/2026-12-24/ja1.mp3?g=1798060024",
+   "en_audio": "audio/2026-12-24/en1.mp3?g=1798060024"
+  },
+  {
+   "speaker": "部下",
+   "ja": "八割ほど終わっています。今週中には完了する見込みです。",
+   "ruby": "<ruby>八割<rt>はちわり</rt></ruby>ほど<ruby>終<rt>お</rt></ruby>わっています。<ruby>今週中<rt>こんしゅうちゅう</rt></ruby>には<ruby>完了<rt>かんりょう</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "en": "It's about eighty percent done. I expect to finish within this week.",
+   "cn": "完成了八成左右，预计本周内能做完。",
+   "ja_audio": "audio/2026-12-24/ja2.mp3?g=1798060024",
+   "en_audio": "audio/2026-12-24/en2.mp3?g=1798060024"
+  },
+  {
+   "speaker": "上司",
+   "ja": "順調ですね。何か困っていることはありますか。",
+   "ruby": "<ruby>順調<rt>じゅんちょう</rt></ruby>ですね。<ruby>何<rt>なに</rt></ruby>か<ruby>困<rt>こま</rt></ruby>っていることはありますか。",
+   "en": "That's on track. Is anything giving you trouble?",
+   "cn": "挺顺利的。有什么困难吗？",
+   "ja_audio": "audio/2026-12-24/ja3.mp3?g=1798060024",
+   "en_audio": "audio/2026-12-24/en3.mp3?g=1798060024"
+  },
+  {
+   "speaker": "部下",
+   "ja": "一点、ご相談があります。テスト環境がまだ使えません。",
+   "ruby": "<ruby>一点<rt>いってん</rt></ruby>、ご<ruby>相談<rt>そうだん</rt></ruby>があります。テスト<ruby>環境<rt>かんきょう</rt></ruby>がまだ<ruby>使<rt>つか</rt></ruby>えません。",
+   "en": "There's one thing I'd like to consult you about. The test environment still isn't available.",
+   "cn": "有一点想跟您商量：测试环境还用不了。",
+   "ja_audio": "audio/2026-12-24/ja4.mp3?g=1798060024",
+   "en_audio": "audio/2026-12-24/en4.mp3?g=1798060024"
+  },
+  {
+   "speaker": "上司",
+   "ja": "分かりました。担当者に確認しておきます。",
+   "ruby": "<ruby>分<rt>わ</rt></ruby>かりました。<ruby>担当者<rt>たんとうしゃ</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>しておきます。",
+   "en": "Understood. I'll check with the person in charge.",
+   "cn": "知道了，我去跟负责人确认一下。",
+   "ja_audio": "audio/2026-12-24/ja5.mp3?g=1798060024",
+   "en_audio": "audio/2026-12-24/en5.mp3?g=1798060024"
+  },
+  {
+   "speaker": "部下",
+   "ja": "助かります。進展があれば、またご報告します。",
+   "ruby": "<ruby>助<rt>たす</rt></ruby>かります。<ruby>進展<rt>しんてん</rt></ruby>があれば、またご<ruby>報告<rt>ほうこく</rt></ruby>します。",
+   "en": "That helps a lot. I'll report again when there's progress.",
+   "cn": "太好了。有进展我再向您汇报。",
+   "ja_audio": "audio/2026-12-24/ja6.mp3?g=1798060024",
+   "en_audio": "audio/2026-12-24/en6.mp3?g=1798060024"
+  }
+ ]
+}
