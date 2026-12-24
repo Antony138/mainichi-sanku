@@ -120,6 +120,528 @@
      "cn": "从新宿单程一千日元左右。不早点出发的话人会很多，八点在车站见吧。"
     }
    ]
+  },
+  {
+   "scenario": {
+    "title_ja": "電話で迎えを頼む",
+    "title_cn": "打电话请民宿来接",
+    "desc": "在滑雪中心下了巴士，打电话请民宿开车来接",
+    "tip": "名字换成订房时留的那个；「お待ちしておりました」= 一直在等您",
+    "learned_from": "italki 12/13"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "もしもし。今日、予約しているリンです。",
+     "ruby": "もしもし。<ruby>今日<rt>きょう</rt></ruby>、<ruby>予約<rt>よやく</rt></ruby>しているリンです。",
+     "en": "Hello. This is Lin. I have a reservation for today.",
+     "cn": "喂，我是今天有预约的林。"
+    },
+    {
+     "speaker": "宿",
+     "ja": "リン様ですね。お待ちしておりました。",
+     "ruby": "リン<ruby>様<rt>さま</rt></ruby>ですね。お<ruby>待<rt>ま</rt></ruby>ちしておりました。",
+     "en": "Yes, Lin. We've been expecting you.",
+     "cn": "是姓林的客人吧，一直在等您。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "今、スキーセンターに着いたんですが、迎えをお願いできますか。",
+     "ruby": "<ruby>今<rt>いま</rt></ruby>、スキーセンターに<ruby>着<rt>つ</rt></ruby>いたんですが、<ruby>迎<rt>むか</rt></ruby>えをお<ruby>願<rt>ねが</rt></ruby>いできますか。",
+     "en": "We've just arrived at the ski center. Could you pick us up?",
+     "cn": "我们刚到滑雪中心，能麻烦您来接吗？"
+    },
+    {
+     "speaker": "宿",
+     "ja": "はい、すぐ行きます。何名様ですか。",
+     "ruby": "はい、すぐ<ruby>行<rt>い</rt></ruby>きます。<ruby>何名様<rt>なんめいさま</rt></ruby>ですか。",
+     "en": "Sure, I'll come right away. How many people?",
+     "cn": "好的，马上过去。一共几位？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "四人です。荷物もあります。どこで待てばいいですか。",
+     "ruby": "<ruby>四人<rt>よにん</rt></ruby>です。<ruby>荷物<rt>にもつ</rt></ruby>もあります。どこで<ruby>待<rt>ま</rt></ruby>てばいいですか。",
+     "en": "Four. We have luggage too. Where should we wait?",
+     "cn": "四个人，还有行李。我们在哪里等好？"
+    },
+    {
+     "speaker": "宿",
+     "ja": "入口の前で待っていてください。五分ぐらいで着きます。",
+     "ruby": "<ruby>入口<rt>いりぐち</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>待<rt>ま</rt></ruby>っていてください。<ruby>五分<rt>ごふん</rt></ruby>ぐらいで<ruby>着<rt>つ</rt></ruby>きます。",
+     "en": "Please wait in front of the entrance. I'll be there in about five minutes.",
+     "cn": "请在入口前面等。大概五分钟到。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "分かりました。よろしくお願いします。",
+     "ruby": "<ruby>分<rt>わ</rt></ruby>かりました。よろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
+     "en": "Got it. Thank you.",
+     "cn": "知道了，麻烦您了。"
+    }
+   ]
+  },
+  {
+   "scenario": {
+    "title_ja": "宿に荷物を置いて着替える",
+    "title_cn": "到民宿放行李、换衣服",
+    "desc": "还没到入住时间，先放行李、换滑雪服，顺便问洗澡和晚饭",
+    "tip": "「お預かりします」= 我们替您保管；雪场附近的店关得早，趁早问",
+    "learned_from": "italki 12/13"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "こんにちは。予約したリンです。お世話になります。",
+     "ruby": "こんにちは。<ruby>予約<rt>よやく</rt></ruby>したリンです。お<ruby>世話<rt>せわ</rt></ruby>になります。",
+     "en": "Hello, I'm Lin, I have a reservation. Thank you for having us.",
+     "cn": "您好，我是预约的林。这两天麻烦您了。"
+    },
+    {
+     "speaker": "宿",
+     "ja": "いらっしゃいませ。お部屋は三時からですが、お荷物は先にお預かりします。",
+     "ruby": "いらっしゃいませ。お<ruby>部屋<rt>へや</rt></ruby>は<ruby>三時<rt>さんじ</rt></ruby>からですが、お<ruby>荷物<rt>にもつ</rt></ruby>は<ruby>先<rt>さき</rt></ruby>にお<ruby>預<rt>あず</rt></ruby>かりします。",
+     "en": "Welcome. Your room will be ready from three, but we can take your luggage now.",
+     "cn": "欢迎。房间三点才能进，行李可以先帮您保管。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "すぐ滑りに行きたいんですが、どこで着替えればいいですか。",
+     "ruby": "すぐ<ruby>滑<rt>すべ</rt></ruby>りに<ruby>行<rt>い</rt></ruby>きたいんですが、どこで<ruby>着替<rt>きが</rt></ruby>えればいいですか。",
+     "en": "We'd like to go skiing right away. Where should we change?",
+     "cn": "我们想马上去滑雪，在哪里换衣服好？"
+    },
+    {
+     "speaker": "宿",
+     "ja": "奥の部屋を使ってください。お風呂は何時がいいですか。",
+     "ruby": "<ruby>奥<rt>おく</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってください。お<ruby>風呂<rt>ふろ</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>がいいですか。",
+     "en": "Please use the room in the back. What time would you like the bath?",
+     "cn": "请用里面那间。洗澡想约几点？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "七時でお願いします。近くで晩ご飯を食べたいんですが、今日開いている店はありますか。",
+     "ruby": "<ruby>七時<rt>しちじ</rt></ruby>でお<ruby>願<rt>ねが</rt></ruby>いします。<ruby>近<rt>ちか</rt></ruby>くで<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べたいんですが、<ruby>今日<rt>きょう</rt></ruby><ruby>開<rt>あ</rt></ruby>いている<ruby>店<rt>みせ</rt></ruby>はありますか。",
+     "en": "Seven, please. We'd like to have dinner nearby. Are any places open today?",
+     "cn": "七点吧。我们想在附近吃晚饭，今天有开着的店吗？"
+    },
+    {
+     "speaker": "宿",
+     "ja": "ありますが、この辺は早く閉まる店が多いですよ。",
+     "ruby": "ありますが、この<ruby>辺<rt>へん</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>閉<rt>し</rt></ruby>まる<ruby>店<rt>みせ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いですよ。",
+     "en": "Yes, but many places around here close early.",
+     "cn": "有的，不过这一带很多店关得早。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "じゃあ、早めに行きます。ありがとうございます。",
+     "ruby": "じゃあ、<ruby>早<rt>はや</rt></ruby>めに<ruby>行<rt>い</rt></ruby>きます。ありがとうございます。",
+     "en": "Then we'll go early. Thank you.",
+     "cn": "那我们早点去。谢谢。"
+    }
+   ]
+  },
+  {
+   "scenario": {
+    "title_ja": "スキーをレンタルする",
+    "title_cn": "租雪具",
+    "desc": "在租赁柜台替大家租雪板、雪鞋和滑雪服",
+    "tip": "雪板：「板」；雪杖：「ストック」；归还：「返却」。被问「補償はつけますか」是问要不要加损坏保障",
+    "learned_from": "italki 12/13"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "すみません、スキーのセットを四人分借りたいんですが。",
+     "ruby": "すみません、スキーのセットを<ruby>四人分<rt>よにんぶん</rt></ruby><ruby>借<rt>か</rt></ruby>りたいんですが。",
+     "en": "Excuse me, we'd like to rent ski sets for four people.",
+     "cn": "不好意思，想租四个人的滑雪套装。"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "はい。ウェアもお使いになりますか。",
+     "ruby": "はい。ウェアもお<ruby>使<rt>つか</rt></ruby>いになりますか。",
+     "en": "Sure. Will you need ski wear too?",
+     "cn": "好的。滑雪服也要吗？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "ウェアは二人分お願いします。",
+     "ruby": "ウェアは<ruby>二人分<rt>ふたりぶん</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします。",
+     "en": "Ski wear for two, please.",
+     "cn": "滑雪服要两个人的。"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "では、こちらの紙にお名前と身長、足のサイズを書いてください。",
+     "ruby": "では、こちらの<ruby>紙<rt>かみ</rt></ruby>にお<ruby>名前<rt>なまえ</rt></ruby>と<ruby>身長<rt>しんちょう</rt></ruby>、<ruby>足<rt>あし</rt></ruby>のサイズを<ruby>書<rt>か</rt></ruby>いてください。",
+     "en": "Then please write your names, heights and shoe sizes on this form.",
+     "cn": "那请在这张纸上写姓名、身高和脚的尺码。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "はい。板の長さはどう選べばいいですか。",
+     "ruby": "はい。<ruby>板<rt>いた</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さはどう<ruby>選<rt>えら</rt></ruby>べばいいですか。",
+     "en": "OK. How should we choose the ski length?",
+     "cn": "好的。雪板的长度该怎么选？"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "身長に合わせて選びますね。スキーは初めてですか。",
+     "ruby": "<ruby>身長<rt>しんちょう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>選<rt>えら</rt></ruby>びますね。スキーは<ruby>初<rt>はじ</rt></ruby>めてですか。",
+     "en": "We'll choose by your height. Is this your first time skiing?",
+     "cn": "我们按身高来选。第一次滑雪吗？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "私は滑ったことがありますが、友達は初心者です。何時までに返せばいいですか。",
+     "ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>滑<rt>すべ</rt></ruby>ったことがありますが、<ruby>友達<rt>ともだち</rt></ruby>は<ruby>初心者<rt>しょしんしゃ</rt></ruby>です。<ruby>何時<rt>なんじ</rt></ruby>までに<ruby>返<rt>かえ</rt></ruby>せばいいですか。",
+     "en": "I've skied before, but my friends are beginners. By what time should we return these?",
+     "cn": "我滑过，朋友们是初学者。最晚几点还？"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "五時までに返却をお願いします。",
+     "ruby": "<ruby>五時<rt>ごじ</rt></ruby>までに<ruby>返却<rt>へんきゃく</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+     "en": "Please return them by five.",
+     "cn": "请在五点前归还。"
+    }
+   ]
+  },
+  {
+   "scenario": {
+    "title_ja": "ブーツのサイズを替える",
+    "title_cn": "雪鞋不合脚，换尺码",
+    "desc": "试穿租来的雪鞋，脚尖顶着疼，请店员换大一号",
+    "tip": "紧：「きつい」；松：「ゆるい」；脚尖：「つま先」；脚跟：「かかと」",
+    "learned_from": "italki 12/13"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "すみません、このブーツ、ちょっときついんですが。",
+     "ruby": "すみません、このブーツ、ちょっときついんですが。",
+     "en": "Excuse me, these boots are a bit tight.",
+     "cn": "不好意思，这双雪鞋有点紧。"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "どこが痛いですか。",
+     "ruby": "どこが<ruby>痛<rt>いた</rt></ruby>いですか。",
+     "en": "Where does it hurt?",
+     "cn": "哪里疼？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "つま先が痛いです。",
+     "ruby": "つま<ruby>先<rt>さき</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。",
+     "en": "My toes hurt.",
+     "cn": "脚尖疼。"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "膝を曲げてみてください。まだ痛いですか。",
+     "ruby": "<ruby>膝<rt>ひざ</rt></ruby>を<ruby>曲<rt>ま</rt></ruby>げてみてください。まだ<ruby>痛<rt>いた</rt></ruby>いですか。",
+     "en": "Try bending your knees. Does it still hurt?",
+     "cn": "膝盖弯一下试试。还疼吗？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "はい、まだ痛いです。もう少し大きいのに替えたいんですが。",
+     "ruby": "はい、まだ<ruby>痛<rt>いた</rt></ruby>いです。もう<ruby>少<rt>すこ</rt></ruby>し<ruby>大<rt>おお</rt></ruby>きいのに<ruby>替<rt>か</rt></ruby>えたいんですが。",
+     "en": "Yes, it still does. I'd like to change to a slightly bigger pair.",
+     "cn": "还是疼。我想换大一点的。"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "では、二十七センチを履いてみてください。",
+     "ruby": "では、<ruby>二十七<rt>にじゅうなな</rt></ruby>センチを<ruby>履<rt>は</rt></ruby>いてみてください。",
+     "en": "Then please try the 27 cm.",
+     "cn": "那请试试 27 厘米的。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "ちょうどいいです。バックルはどのくらい締めればいいですか。",
+     "ruby": "ちょうどいいです。バックルはどのくらい<ruby>締<rt>し</rt></ruby>めればいいですか。",
+     "en": "These fit just right. How tight should I fasten the buckles?",
+     "cn": "正好。卡扣要扣多紧？"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "かかとが動かないくらいに締めてください。",
+     "ruby": "かかとが<ruby>動<rt>うご</rt></ruby>かないくらいに<ruby>締<rt>し</rt></ruby>めてください。",
+     "en": "Fasten them so your heel doesn't move.",
+     "cn": "扣到脚跟不会动就行。"
+    }
+   ]
+  },
+  {
+   "scenario": {
+    "title_ja": "リフト券を買う",
+    "title_cn": "买缆车券",
+    "desc": "中午到窗口，问半天滑哪种票合适",
+    "tip": "过闸机时票放口袋里就能感应，不用拿出来；「お得」= 划算",
+    "learned_from": "italki 12/13 · 11/26"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "すみません、リフト券を買いたいんですが、どれを買えばいいですか。",
+     "ruby": "すみません、リフト<ruby>券<rt>けん</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたいんですが、どれを<ruby>買<rt>か</rt></ruby>えばいいですか。",
+     "en": "Excuse me, we'd like to buy lift tickets. Which one should we get?",
+     "cn": "不好意思，想买缆车券，买哪种好？"
+    },
+    {
+     "speaker": "係員",
+     "ja": "今日は何時ごろまで滑りますか。",
+     "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>ごろまで<ruby>滑<rt>すべ</rt></ruby>りますか。",
+     "en": "Until about what time will you ski today?",
+     "cn": "今天打算滑到几点左右？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "四時ごろまでです。",
+     "ruby": "<ruby>四時<rt>よじ</rt></ruby>ごろまでです。",
+     "en": "Until around four.",
+     "cn": "到四点左右。"
+    },
+    {
+     "speaker": "係員",
+     "ja": "四時までなら、四時間券がお得ですよ。",
+     "ruby": "<ruby>四時<rt>よじ</rt></ruby>までなら、<ruby>四時間券<rt>よじかんけん</rt></ruby>がお<ruby>得<rt>とく</rt></ruby>ですよ。",
+     "en": "If it's until four, the four-hour ticket is a good deal.",
+     "cn": "到四点的话，四小时券划算。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "じゃあ、四時間券を四枚お願いします。カードで払えますか。",
+     "ruby": "じゃあ、<ruby>四時間券<rt>よじかんけん</rt></ruby>を<ruby>四枚<rt>よんまい</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします。カードで<ruby>払<rt>はら</rt></ruby>えますか。",
+     "en": "Then four four-hour tickets, please. Can I pay by card?",
+     "cn": "那要四张四小时券。能刷卡吗？"
+    },
+    {
+     "speaker": "係員",
+     "ja": "はい、大丈夫です。となりのスキー場では使えませんが、よろしいですか。",
+     "ruby": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。となりのスキー<ruby>場<rt>じょう</rt></ruby>では<ruby>使<rt>つか</rt></ruby>えませんが、よろしいですか。",
+     "en": "Yes, that's fine. It can't be used at the ski area next door. Is that all right?",
+     "cn": "可以。在旁边的雪场不能用，可以吗？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "はい、ここだけで大丈夫です。",
+     "ruby": "はい、ここだけで<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。",
+     "en": "Yes, just this one is fine.",
+     "cn": "可以，只滑这里就行。"
+    },
+    {
+     "speaker": "係員",
+     "ja": "では、券をポケットに入れて、そのままゲートを通ってください。",
+     "ruby": "では、<ruby>券<rt>けん</rt></ruby>をポケットに<ruby>入<rt>い</rt></ruby>れて、そのままゲートを<ruby>通<rt>とお</rt></ruby>ってください。",
+     "en": "Then put the ticket in your pocket and just go through the gate.",
+     "cn": "那请把票放进口袋，直接过闸机就行。"
+    }
+   ]
+  },
+  {
+   "scenario": {
+    "title_ja": "初心者のコースを聞く",
+    "title_cn": "问初学者去哪条雪道",
+    "desc": "雪少时开放的雪道不多，先问清楚哪里能滑、朋友在哪里练",
+    "tip": "平缓：「緩やか」；夜场：「ナイター」；停运：「運休」",
+    "learned_from": "italki 12/13"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "すみません、今日はどのコースが開いていますか。",
+     "ruby": "すみません、<ruby>今日<rt>きょう</rt></ruby>はどのコースが<ruby>開<rt>あ</rt></ruby>いていますか。",
+     "en": "Excuse me, which courses are open today?",
+     "cn": "不好意思，今天哪些雪道开着？"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "この地図で丸がついているコースです。",
+     "ruby": "この<ruby>地図<rt>ちず</rt></ruby>で<ruby>丸<rt>まる</rt></ruby>がついているコースです。",
+     "en": "The ones with a circle on this map.",
+     "cn": "这张地图上画了圈的就是。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "友達は初めてなんですが、どこで練習すればいいですか。",
+     "ruby": "<ruby>友達<rt>ともだち</rt></ruby>は<ruby>初<rt>はじ</rt></ruby>めてなんですが、どこで<ruby>練習<rt>れんしゅう</rt></ruby>すればいいですか。",
+     "en": "It's my friends' first time. Where should they practice?",
+     "cn": "朋友是第一次滑，在哪里练习好？"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "目の前のコースが広くて、緩やかですよ。",
+     "ruby": "<ruby>目<rt>め</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>のコースが<ruby>広<rt>ひろ</rt></ruby>くて、<ruby>緩<rt>ゆる</rt></ruby>やかですよ。",
+     "en": "The course right in front of us is wide and gentle.",
+     "cn": "眼前这条雪道又宽又平缓。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "どのリフトに乗ればいいですか。",
+     "ruby": "どのリフトに<ruby>乗<rt>の</rt></ruby>ればいいですか。",
+     "en": "Which lift should we take?",
+     "cn": "该坐哪条缆车？"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "あの二人乗りのリフトです。降りるとき、気をつけてください。",
+     "ruby": "あの<ruby>二人乗<rt>ふたりの</rt></ruby>りのリフトです。<ruby>降<rt>お</rt></ruby>りるとき、<ruby>気<rt>き</rt></ruby>をつけてください。",
+     "en": "That two-seater over there. Be careful when you get off.",
+     "cn": "那边的双人缆车。下来时请小心。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "リフトは何時まで動いていますか。",
+     "ruby": "リフトは<ruby>何時<rt>なんじ</rt></ruby>まで<ruby>動<rt>うご</rt></ruby>いていますか。",
+     "en": "Until what time does the lift run?",
+     "cn": "缆车开到几点？"
+    },
+    {
+     "speaker": "スタッフ",
+     "ja": "昼は五時までです。そのあと、ナイターもありますよ。",
+     "ruby": "<ruby>昼<rt>ひる</rt></ruby>は<ruby>五時<rt>ごじ</rt></ruby>までです。そのあと、ナイターもありますよ。",
+     "en": "Until five for daytime. After that there's night skiing too.",
+     "cn": "白天到五点。之后还有夜场。"
+    }
+   ]
+  },
+  {
+   "scenario": {
+    "title_ja": "友達がけがをした",
+    "title_cn": "朋友受伤了，找人帮忙",
+    "desc": "朋友摔倒站不起来，找最近的雪场工作人员",
+    "tip": "「どうすればいいですか」问怎么办；「何をすればいいですか」问自己要做哪件事",
+    "learned_from": "italki 12/13"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "すみません！友達が転んで、足をけがしたんですが、どうすればいいですか。",
+     "ruby": "すみません！<ruby>友達<rt>ともだち</rt></ruby>が<ruby>転<rt>ころ</rt></ruby>んで、<ruby>足<rt>あし</rt></ruby>をけがしたんですが、どうすればいいですか。",
+     "en": "Excuse me! My friend fell and hurt their leg. What should we do?",
+     "cn": "不好意思！我朋友摔倒伤了腿，该怎么办？"
+    },
+    {
+     "speaker": "係員",
+     "ja": "今、どこにいますか。",
+     "ruby": "<ruby>今<rt>いま</rt></ruby>、どこにいますか。",
+     "en": "Where are they now?",
+     "cn": "现在人在哪里？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "あのリフトの下です。赤いウェアを着ています。",
+     "ruby": "あのリフトの<ruby>下<rt>した</rt></ruby>です。<ruby>赤<rt>あか</rt></ruby>いウェアを<ruby>着<rt>き</rt></ruby>ています。",
+     "en": "Under that lift, in red ski wear.",
+     "cn": "在那条缆车下面，穿红色滑雪服。"
+    },
+    {
+     "speaker": "係員",
+     "ja": "立てますか。",
+     "ruby": "<ruby>立<rt>た</rt></ruby>てますか。",
+     "en": "Can they stand?",
+     "cn": "能站起来吗？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "いいえ、痛くて立てません。",
+     "ruby": "いいえ、<ruby>痛<rt>いた</rt></ruby>くて<ruby>立<rt>た</rt></ruby>てません。",
+     "en": "No, it hurts too much to stand.",
+     "cn": "不能，疼得站不起来。"
+    },
+    {
+     "speaker": "係員",
+     "ja": "分かりました。すぐパトロールを呼びます。",
+     "ruby": "<ruby>分<rt>わ</rt></ruby>かりました。すぐパトロールを<ruby>呼<rt>よ</rt></ruby>びます。",
+     "en": "Understood. I'll call the ski patrol right away.",
+     "cn": "知道了，我马上叫巡逻队。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "ありがとうございます。私は何をすればいいですか。",
+     "ruby": "ありがとうございます。<ruby>私<rt>わたし</rt></ruby>は<ruby>何<rt>なに</rt></ruby>をすればいいですか。",
+     "en": "Thank you. What should I do?",
+     "cn": "谢谢。我要做什么？"
+    },
+    {
+     "speaker": "係員",
+     "ja": "お友達の少し上に、板をバツの形に立てて、そこで待っていてください。",
+     "ruby": "お<ruby>友達<rt>ともだち</rt></ruby>の<ruby>少<rt>すこ</rt></ruby>し<ruby>上<rt>うえ</rt></ruby>に、<ruby>板<rt>いた</rt></ruby>をバツの<ruby>形<rt>かたち</rt></ruby>に<ruby>立<rt>た</rt></ruby>てて、そこで<ruby>待<rt>ま</rt></ruby>っていてください。",
+     "en": "Stand the skis in an X a little uphill of your friend and wait there.",
+     "cn": "把雪板在朋友上方一点的地方交叉立成 ×，在那里等着。"
+    }
+   ]
+  },
+  {
+   "scenario": {
+    "title_ja": "チェックアウトして荷物を預ける",
+    "title_cn": "退房后寄存行李",
+    "desc": "早上退房，行李先留在民宿，滑完回来拿，再去坐巴士",
+    "tip": "寄存：「荷物を預ける」；「〜てもいいですか」= 可以……吗",
+    "learned_from": "italki 12/13"
+   },
+   "lines": [
+    {
+     "speaker": "自分",
+     "ja": "おはようございます。チェックアウトをお願いします。",
+     "ruby": "おはようございます。チェックアウトをお<ruby>願<rt>ねが</rt></ruby>いします。",
+     "en": "Good morning. I'd like to check out.",
+     "cn": "早上好，我要退房。"
+    },
+    {
+     "speaker": "宿",
+     "ja": "はい、ありがとうございました。今日も滑りますか。",
+     "ruby": "はい、ありがとうございました。<ruby>今日<rt>きょう</rt></ruby>も<ruby>滑<rt>すべ</rt></ruby>りますか。",
+     "en": "Certainly, thank you for staying. Are you skiing today too?",
+     "cn": "好的，谢谢入住。今天还滑吗？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "はい。三時ごろまで滑りたいんですが、荷物を預けてもいいですか。",
+     "ruby": "はい。<ruby>三時<rt>さんじ</rt></ruby>ごろまで<ruby>滑<rt>すべ</rt></ruby>りたいんですが、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預<rt>あず</rt></ruby>けてもいいですか。",
+     "en": "Yes. We'd like to ski until around three. May we leave our luggage here?",
+     "cn": "滑。我们想滑到三点左右，行李可以寄存吗？"
+    },
+    {
+     "speaker": "宿",
+     "ja": "いいですよ。玄関の横に置いてください。",
+     "ruby": "いいですよ。<ruby>玄関<rt>げんかん</rt></ruby>の<ruby>横<rt>よこ</rt></ruby>に<ruby>置<rt>お</rt></ruby>いてください。",
+     "en": "Sure. Please leave it beside the entrance.",
+     "cn": "可以，请放在玄关旁边。"
+    },
+    {
+     "speaker": "自分",
+     "ja": "戻ってから、どこで着替えればいいですか。",
+     "ruby": "<ruby>戻<rt>もど</rt></ruby>ってから、どこで<ruby>着替<rt>きが</rt></ruby>えればいいですか。",
+     "en": "Where should we change when we come back?",
+     "cn": "回来以后在哪里换衣服好？"
+    },
+    {
+     "speaker": "宿",
+     "ja": "一階の部屋を使ってください。帰りはバスですか。",
+     "ruby": "<ruby>一階<rt>いっかい</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってください。<ruby>帰<rt>かえ</rt></ruby>りはバスですか。",
+     "en": "Please use the room on the first floor. Are you going home by bus?",
+     "cn": "请用一楼的房间。回去坐巴士吗？"
+    },
+    {
+     "speaker": "自分",
+     "ja": "はい、四時半のバスです。ここを何時に出ればいいですか。",
+     "ruby": "はい、<ruby>四時半<rt>よじはん</rt></ruby>のバスです。ここを<ruby>何時<rt>なんじ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ればいいですか。",
+     "en": "Yes, the 4:30 bus. What time should we leave here?",
+     "cn": "对，四点半的巴士。几点从这里出发好？"
+    },
+    {
+     "speaker": "宿",
+     "ja": "歩いて五分ぐらいですから、四時十五分に出れば大丈夫ですよ。",
+     "ruby": "<ruby>歩<rt>ある</rt></ruby>いて<ruby>五分<rt>ごふん</rt></ruby>ぐらいですから、<ruby>四時十五分<rt>よじじゅうごふん</rt></ruby>に<ruby>出<rt>で</rt></ruby>れば<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。",
+     "en": "It's about a five-minute walk to the stop, so if you leave at 4:15 you'll be fine.",
+     "cn": "走到车站五分钟左右，四点十五分出发就没问题。"
+    }
+   ]
   }
  ],
  "days": [
