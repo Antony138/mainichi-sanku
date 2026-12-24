@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-25",
+ "scenario": {
+  "title_ja": "電話で迎えを頼む",
+  "title_cn": "打电话请民宿来接",
+  "desc": "在滑雪中心下了巴士，打电话请民宿开车来接",
+  "tip": "名字换成订房时留的那个；「お待ちしておりました」= 一直在等您",
+  "learned_from": "italki 12/13"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "もしもし。今日、予約しているリンです。",
+   "ruby": "もしもし。<ruby>今日<rt>きょう</rt></ruby>、<ruby>予約<rt>よやく</rt></ruby>しているリンです。",
+   "en": "Hello. This is Lin. I have a reservation for today.",
+   "cn": "喂，我是今天有预约的林。",
+   "ja_audio": "audio/2026-12-25/ja1.mp3?g=1798146403",
+   "en_audio": "audio/2026-12-25/en1.mp3?g=1798146403"
+  },
+  {
+   "speaker": "宿",
+   "ja": "リン様ですね。お待ちしておりました。",
+   "ruby": "リン<ruby>様<rt>さま</rt></ruby>ですね。お<ruby>待<rt>ま</rt></ruby>ちしておりました。",
+   "en": "Yes, Lin. We've been expecting you.",
+   "cn": "是姓林的客人吧，一直在等您。",
+   "ja_audio": "audio/2026-12-25/ja2.mp3?g=1798146403",
+   "en_audio": "audio/2026-12-25/en2.mp3?g=1798146403"
+  },
+  {
+   "speaker": "自分",
+   "ja": "今、スキーセンターに着いたんですが、迎えをお願いできますか。",
+   "ruby": "<ruby>今<rt>いま</rt></ruby>、スキーセンターに<ruby>着<rt>つ</rt></ruby>いたんですが、<ruby>迎<rt>むか</rt></ruby>えをお<ruby>願<rt>ねが</rt></ruby>いできますか。",
+   "en": "We've just arrived at the ski center. Could you pick us up?",
+   "cn": "我们刚到滑雪中心，能麻烦您来接吗？",
+   "ja_audio": "audio/2026-12-25/ja3.mp3?g=1798146403",
+   "en_audio": "audio/2026-12-25/en3.mp3?g=1798146403"
+  },
+  {
+   "speaker": "宿",
+   "ja": "はい、すぐ行きます。何名様ですか。",
+   "ruby": "はい、すぐ<ruby>行<rt>い</rt></ruby>きます。<ruby>何名様<rt>なんめいさま</rt></ruby>ですか。",
+   "en": "Sure, I'll come right away. How many people?",
+   "cn": "好的，马上过去。一共几位？",
+   "ja_audio": "audio/2026-12-25/ja4.mp3?g=1798146403",
+   "en_audio": "audio/2026-12-25/en4.mp3?g=1798146403"
+  },
+  {
+   "speaker": "自分",
+   "ja": "四人です。荷物もあります。どこで待てばいいですか。",
+   "ruby": "<ruby>四人<rt>よにん</rt></ruby>です。<ruby>荷物<rt>にもつ</rt></ruby>もあります。どこで<ruby>待<rt>ま</rt></ruby>てばいいですか。",
+   "en": "Four. We have luggage too. Where should we wait?",
+   "cn": "四个人，还有行李。我们在哪里等好？",
+   "ja_audio": "audio/2026-12-25/ja5.mp3?g=1798146403",
+   "en_audio": "audio/2026-12-25/en5.mp3?g=1798146403"
+  },
+  {
+   "speaker": "宿",
+   "ja": "入口の前で待っていてください。五分ぐらいで着きます。",
+   "ruby": "<ruby>入口<rt>いりぐち</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>待<rt>ま</rt></ruby>っていてください。<ruby>五分<rt>ごふん</rt></ruby>ぐらいで<ruby>着<rt>つ</rt></ruby>きます。",
+   "en": "Please wait in front of the entrance. I'll be there in about five minutes.",
+   "cn": "请在入口前面等。大概五分钟到。",
+   "ja_audio": "audio/2026-12-25/ja6.mp3?g=1798146403",
+   "en_audio": "audio/2026-12-25/en6.mp3?g=1798146403"
+  },
+  {
+   "speaker": "自分",
+   "ja": "分かりました。よろしくお願いします。",
+   "ruby": "<ruby>分<rt>わ</rt></ruby>かりました。よろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
+   "en": "Got it. Thank you.",
+   "cn": "知道了，麻烦您了。",
+   "ja_audio": "audio/2026-12-25/ja7.mp3?g=1798146403",
+   "en_audio": "audio/2026-12-25/en7.mp3?g=1798146403"
+  }
+ ]
+}
