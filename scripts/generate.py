@@ -115,6 +115,14 @@ async def main() -> None:
             assert any(p.search(text) for _, p in learned), \
                 f"lessons 场景没用到任何已学内容: {d['scenario']['title_ja']}"
 
+    for d in corpus["days"]:
+        # 每次运行都把全部场景校验一遍：写坏的场景在 push 当下就报错，
+        # 而不是等几周后轮到它的那天早上才发现（那时会每天早上都失败）
+        try:
+            validate(d)
+        except AssertionError as e:
+            raise AssertionError(f"场景「{d.get('scenario', {}).get('title_ja', '?')}」有问题：{e}") from None
+
     today = target_date()
     dstr = today.isoformat()
 
