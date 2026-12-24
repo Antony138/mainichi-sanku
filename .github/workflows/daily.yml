@@ -31,9 +31,13 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
+      # 总是从 main 的最新提交开始：排队等着的那次运行、或者手动点「Re-run」时，
+      # 当天的内容可能已经由前一次运行生成并提交了，这样会直接跳过生成，不会在 rebase 时冲突。
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -59,5 +63,16 @@ jobs:
         with:
           path: site
 
+      # GitHub 偶尔在上传完成后的一瞬间还查不到 artifact（Found 0 artifact(s)），
+      # 或者 Pages 回一句 "Deployment failed, try again later"。失败就等 30 秒再部署一次。
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
