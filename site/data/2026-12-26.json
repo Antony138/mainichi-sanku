@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-26",
+ "scenario": {
+  "title_ja": "宿に荷物を置いて着替える",
+  "title_cn": "到民宿放行李、换衣服",
+  "desc": "还没到入住时间，先放行李、换滑雪服，顺便问洗澡和晚饭",
+  "tip": "「お預かりします」= 我们替您保管；雪场附近的店关得早，趁早问",
+  "learned_from": "italki 12/13"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "こんにちは。予約したリンです。お世話になります。",
+   "ruby": "こんにちは。<ruby>予約<rt>よやく</rt></ruby>したリンです。お<ruby>世話<rt>せわ</rt></ruby>になります。",
+   "en": "Hello, I'm Lin, I have a reservation. Thank you for having us.",
+   "cn": "您好，我是预约的林。这两天麻烦您了。",
+   "ja_audio": "audio/2026-12-26/ja1.mp3?g=1798232831",
+   "en_audio": "audio/2026-12-26/en1.mp3?g=1798232831"
+  },
+  {
+   "speaker": "宿",
+   "ja": "いらっしゃいませ。お部屋は三時からですが、お荷物は先にお預かりします。",
+   "ruby": "いらっしゃいませ。お<ruby>部屋<rt>へや</rt></ruby>は<ruby>三時<rt>さんじ</rt></ruby>からですが、お<ruby>荷物<rt>にもつ</rt></ruby>は<ruby>先<rt>さき</rt></ruby>にお<ruby>預<rt>あず</rt></ruby>かりします。",
+   "en": "Welcome. Your room will be ready from three, but we can take your luggage now.",
+   "cn": "欢迎。房间三点才能进，行李可以先帮您保管。",
+   "ja_audio": "audio/2026-12-26/ja2.mp3?g=1798232831",
+   "en_audio": "audio/2026-12-26/en2.mp3?g=1798232831"
+  },
+  {
+   "speaker": "自分",
+   "ja": "すぐ滑りに行きたいんですが、どこで着替えればいいですか。",
+   "ruby": "すぐ<ruby>滑<rt>すべ</rt></ruby>りに<ruby>行<rt>い</rt></ruby>きたいんですが、どこで<ruby>着替<rt>きが</rt></ruby>えればいいですか。",
+   "en": "We'd like to go skiing right away. Where should we change?",
+   "cn": "我们想马上去滑雪，在哪里换衣服好？",
+   "ja_audio": "audio/2026-12-26/ja3.mp3?g=1798232831",
+   "en_audio": "audio/2026-12-26/en3.mp3?g=1798232831"
+  },
+  {
+   "speaker": "宿",
+   "ja": "奥の部屋を使ってください。お風呂は何時がいいですか。",
+   "ruby": "<ruby>奥<rt>おく</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってください。お<ruby>風呂<rt>ふろ</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>がいいですか。",
+   "en": "Please use the room in the back. What time would you like the bath?",
+   "cn": "请用里面那间。洗澡想约几点？",
+   "ja_audio": "audio/2026-12-26/ja4.mp3?g=1798232831",
+   "en_audio": "audio/2026-12-26/en4.mp3?g=1798232831"
+  },
+  {
+   "speaker": "自分",
+   "ja": "七時でお願いします。近くで晩ご飯を食べたいんですが、今日開いている店はありますか。",
+   "ruby": "<ruby>七時<rt>しちじ</rt></ruby>でお<ruby>願<rt>ねが</rt></ruby>いします。<ruby>近<rt>ちか</rt></ruby>くで<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べたいんですが、<ruby>今日<rt>きょう</rt></ruby><ruby>開<rt>あ</rt></ruby>いている<ruby>店<rt>みせ</rt></ruby>はありますか。",
+   "en": "Seven, please. We'd like to have dinner nearby. Are any places open today?",
+   "cn": "七点吧。我们想在附近吃晚饭，今天有开着的店吗？",
+   "ja_audio": "audio/2026-12-26/ja5.mp3?g=1798232831",
+   "en_audio": "audio/2026-12-26/en5.mp3?g=1798232831"
+  },
+  {
+   "speaker": "宿",
+   "ja": "ありますが、この辺は早く閉まる店が多いですよ。",
+   "ruby": "ありますが、この<ruby>辺<rt>へん</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>閉<rt>し</rt></ruby>まる<ruby>店<rt>みせ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いですよ。",
+   "en": "Yes, but many places around here close early.",
+   "cn": "有的，不过这一带很多店关得早。",
+   "ja_audio": "audio/2026-12-26/ja6.mp3?g=1798232831",
+   "en_audio": "audio/2026-12-26/en6.mp3?g=1798232831"
+  },
+  {
+   "speaker": "自分",
+   "ja": "じゃあ、早めに行きます。ありがとうございます。",
+   "ruby": "じゃあ、<ruby>早<rt>はや</rt></ruby>めに<ruby>行<rt>い</rt></ruby>きます。ありがとうございます。",
+   "en": "Then we'll go early. Thank you.",
+   "cn": "那我们早点去。谢谢。",
+   "ja_audio": "audio/2026-12-26/ja7.mp3?g=1798232831",
+   "en_audio": "audio/2026-12-26/en7.mp3?g=1798232831"
+  }
+ ]
+}
