@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-27",
+ "scenario": {
+  "title_ja": "スキーをレンタルする",
+  "title_cn": "租雪具",
+  "desc": "在租赁柜台替大家租雪板、雪鞋和滑雪服",
+  "tip": "雪板：「板」；雪杖：「ストック」；归还：「返却」。被问「補償はつけますか」是问要不要加损坏保障",
+  "learned_from": "italki 12/13"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "すみません、スキーのセットを四人分借りたいんですが。",
+   "ruby": "すみません、スキーのセットを<ruby>四人分<rt>よにんぶん</rt></ruby><ruby>借<rt>か</rt></ruby>りたいんですが。",
+   "en": "Excuse me, we'd like to rent ski sets for four people.",
+   "cn": "不好意思，想租四个人的滑雪套装。",
+   "ja_audio": "audio/2026-12-27/ja1.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en1.mp3?g=1798319164"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "はい。ウェアもお使いになりますか。",
+   "ruby": "はい。ウェアもお<ruby>使<rt>つか</rt></ruby>いになりますか。",
+   "en": "Sure. Will you need ski wear too?",
+   "cn": "好的。滑雪服也要吗？",
+   "ja_audio": "audio/2026-12-27/ja2.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en2.mp3?g=1798319164"
+  },
+  {
+   "speaker": "自分",
+   "ja": "ウェアは二人分お願いします。",
+   "ruby": "ウェアは<ruby>二人分<rt>ふたりぶん</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします。",
+   "en": "Ski wear for two, please.",
+   "cn": "滑雪服要两个人的。",
+   "ja_audio": "audio/2026-12-27/ja3.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en3.mp3?g=1798319164"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "では、こちらの紙にお名前と身長、足のサイズを書いてください。",
+   "ruby": "では、こちらの<ruby>紙<rt>かみ</rt></ruby>にお<ruby>名前<rt>なまえ</rt></ruby>と<ruby>身長<rt>しんちょう</rt></ruby>、<ruby>足<rt>あし</rt></ruby>のサイズを<ruby>書<rt>か</rt></ruby>いてください。",
+   "en": "Then please write your names, heights and shoe sizes on this form.",
+   "cn": "那请在这张纸上写姓名、身高和脚的尺码。",
+   "ja_audio": "audio/2026-12-27/ja4.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en4.mp3?g=1798319164"
+  },
+  {
+   "speaker": "自分",
+   "ja": "はい。板の長さはどう選べばいいですか。",
+   "ruby": "はい。<ruby>板<rt>いた</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さはどう<ruby>選<rt>えら</rt></ruby>べばいいですか。",
+   "en": "OK. How should we choose the ski length?",
+   "cn": "好的。雪板的长度该怎么选？",
+   "ja_audio": "audio/2026-12-27/ja5.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en5.mp3?g=1798319164"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "身長に合わせて選びますね。スキーは初めてですか。",
+   "ruby": "<ruby>身長<rt>しんちょう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>選<rt>えら</rt></ruby>びますね。スキーは<ruby>初<rt>はじ</rt></ruby>めてですか。",
+   "en": "We'll choose by your height. Is this your first time skiing?",
+   "cn": "我们按身高来选。第一次滑雪吗？",
+   "ja_audio": "audio/2026-12-27/ja6.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en6.mp3?g=1798319164"
+  },
+  {
+   "speaker": "自分",
+   "ja": "私は滑ったことがありますが、友達は初心者です。何時までに返せばいいですか。",
+   "ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>滑<rt>すべ</rt></ruby>ったことがありますが、<ruby>友達<rt>ともだち</rt></ruby>は<ruby>初心者<rt>しょしんしゃ</rt></ruby>です。<ruby>何時<rt>なんじ</rt></ruby>までに<ruby>返<rt>かえ</rt></ruby>せばいいですか。",
+   "en": "I've skied before, but my friends are beginners. By what time should we return these?",
+   "cn": "我滑过，朋友们是初学者。最晚几点还？",
+   "ja_audio": "audio/2026-12-27/ja7.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en7.mp3?g=1798319164"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "五時までに返却をお願いします。",
+   "ruby": "<ruby>五時<rt>ごじ</rt></ruby>までに<ruby>返却<rt>へんきゃく</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+   "en": "Please return them by five.",
+   "cn": "请在五点前归还。",
+   "ja_audio": "audio/2026-12-27/ja8.mp3?g=1798319164",
+   "en_audio": "audio/2026-12-27/en8.mp3?g=1798319164"
+  }
+ ]
+}
