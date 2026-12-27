@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-28",
+ "scenario": {
+  "title_ja": "ブーツのサイズを替える",
+  "title_cn": "雪鞋不合脚，换尺码",
+  "desc": "试穿租来的雪鞋，脚尖顶着疼，请店员换大一号",
+  "tip": "紧：「きつい」；松：「ゆるい」；脚尖：「つま先」；脚跟：「かかと」",
+  "learned_from": "italki 12/13"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "すみません、このブーツ、ちょっときついんですが。",
+   "ruby": "すみません、このブーツ、ちょっときついんですが。",
+   "en": "Excuse me, these boots are a bit tight.",
+   "cn": "不好意思，这双雪鞋有点紧。",
+   "ja_audio": "audio/2026-12-28/ja1.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en1.mp3?g=1798405605"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "どこが痛いですか。",
+   "ruby": "どこが<ruby>痛<rt>いた</rt></ruby>いですか。",
+   "en": "Where does it hurt?",
+   "cn": "哪里疼？",
+   "ja_audio": "audio/2026-12-28/ja2.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en2.mp3?g=1798405605"
+  },
+  {
+   "speaker": "自分",
+   "ja": "つま先が痛いです。",
+   "ruby": "つま<ruby>先<rt>さき</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。",
+   "en": "My toes hurt.",
+   "cn": "脚尖疼。",
+   "ja_audio": "audio/2026-12-28/ja3.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en3.mp3?g=1798405605"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "膝を曲げてみてください。まだ痛いですか。",
+   "ruby": "<ruby>膝<rt>ひざ</rt></ruby>を<ruby>曲<rt>ま</rt></ruby>げてみてください。まだ<ruby>痛<rt>いた</rt></ruby>いですか。",
+   "en": "Try bending your knees. Does it still hurt?",
+   "cn": "膝盖弯一下试试。还疼吗？",
+   "ja_audio": "audio/2026-12-28/ja4.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en4.mp3?g=1798405605"
+  },
+  {
+   "speaker": "自分",
+   "ja": "はい、まだ痛いです。もう少し大きいのに替えたいんですが。",
+   "ruby": "はい、まだ<ruby>痛<rt>いた</rt></ruby>いです。もう<ruby>少<rt>すこ</rt></ruby>し<ruby>大<rt>おお</rt></ruby>きいのに<ruby>替<rt>か</rt></ruby>えたいんですが。",
+   "en": "Yes, it still does. I'd like to change to a slightly bigger pair.",
+   "cn": "还是疼。我想换大一点的。",
+   "ja_audio": "audio/2026-12-28/ja5.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en5.mp3?g=1798405605"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "では、二十七センチを履いてみてください。",
+   "ruby": "では、<ruby>二十七<rt>にじゅうなな</rt></ruby>センチを<ruby>履<rt>は</rt></ruby>いてみてください。",
+   "en": "Then please try the 27 cm.",
+   "cn": "那请试试 27 厘米的。",
+   "ja_audio": "audio/2026-12-28/ja6.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en6.mp3?g=1798405605"
+  },
+  {
+   "speaker": "自分",
+   "ja": "ちょうどいいです。バックルはどのくらい締めればいいですか。",
+   "ruby": "ちょうどいいです。バックルはどのくらい<ruby>締<rt>し</rt></ruby>めればいいですか。",
+   "en": "These fit just right. How tight should I fasten the buckles?",
+   "cn": "正好。卡扣要扣多紧？",
+   "ja_audio": "audio/2026-12-28/ja7.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en7.mp3?g=1798405605"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "かかとが動かないくらいに締めてください。",
+   "ruby": "かかとが<ruby>動<rt>うご</rt></ruby>かないくらいに<ruby>締<rt>し</rt></ruby>めてください。",
+   "en": "Fasten them so your heel doesn't move.",
+   "cn": "扣到脚跟不会动就行。",
+   "ja_audio": "audio/2026-12-28/ja8.mp3?g=1798405605",
+   "en_audio": "audio/2026-12-28/en8.mp3?g=1798405605"
+  }
+ ]
+}
