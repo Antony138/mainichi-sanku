@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-29",
+ "scenario": {
+  "title_ja": "リフト券を買う",
+  "title_cn": "买缆车券",
+  "desc": "中午到窗口，问半天滑哪种票合适",
+  "tip": "过闸机时票放口袋里就能感应，不用拿出来；「お得」= 划算",
+  "learned_from": "italki 12/13 · 11/26"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "すみません、リフト券を買いたいんですが、どれを買えばいいですか。",
+   "ruby": "すみません、リフト<ruby>券<rt>けん</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたいんですが、どれを<ruby>買<rt>か</rt></ruby>えばいいですか。",
+   "en": "Excuse me, we'd like to buy lift tickets. Which one should we get?",
+   "cn": "不好意思，想买缆车券，买哪种好？",
+   "ja_audio": "audio/2026-12-29/ja1.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en1.mp3?g=1798492008"
+  },
+  {
+   "speaker": "係員",
+   "ja": "今日は何時ごろまで滑りますか。",
+   "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>ごろまで<ruby>滑<rt>すべ</rt></ruby>りますか。",
+   "en": "Until about what time will you ski today?",
+   "cn": "今天打算滑到几点左右？",
+   "ja_audio": "audio/2026-12-29/ja2.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en2.mp3?g=1798492008"
+  },
+  {
+   "speaker": "自分",
+   "ja": "四時ごろまでです。",
+   "ruby": "<ruby>四時<rt>よじ</rt></ruby>ごろまでです。",
+   "en": "Until around four.",
+   "cn": "到四点左右。",
+   "ja_audio": "audio/2026-12-29/ja3.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en3.mp3?g=1798492008"
+  },
+  {
+   "speaker": "係員",
+   "ja": "四時までなら、四時間券がお得ですよ。",
+   "ruby": "<ruby>四時<rt>よじ</rt></ruby>までなら、<ruby>四時間券<rt>よじかんけん</rt></ruby>がお<ruby>得<rt>とく</rt></ruby>ですよ。",
+   "en": "If it's until four, the four-hour ticket is a good deal.",
+   "cn": "到四点的话，四小时券划算。",
+   "ja_audio": "audio/2026-12-29/ja4.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en4.mp3?g=1798492008"
+  },
+  {
+   "speaker": "自分",
+   "ja": "じゃあ、四時間券を四枚お願いします。カードで払えますか。",
+   "ruby": "じゃあ、<ruby>四時間券<rt>よじかんけん</rt></ruby>を<ruby>四枚<rt>よんまい</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします。カードで<ruby>払<rt>はら</rt></ruby>えますか。",
+   "en": "Then four four-hour tickets, please. Can I pay by card?",
+   "cn": "那要四张四小时券。能刷卡吗？",
+   "ja_audio": "audio/2026-12-29/ja5.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en5.mp3?g=1798492008"
+  },
+  {
+   "speaker": "係員",
+   "ja": "はい、大丈夫です。となりのスキー場では使えませんが、よろしいですか。",
+   "ruby": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。となりのスキー<ruby>場<rt>じょう</rt></ruby>では<ruby>使<rt>つか</rt></ruby>えませんが、よろしいですか。",
+   "en": "Yes, that's fine. It can't be used at the ski area next door. Is that all right?",
+   "cn": "可以。在旁边的雪场不能用，可以吗？",
+   "ja_audio": "audio/2026-12-29/ja6.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en6.mp3?g=1798492008"
+  },
+  {
+   "speaker": "自分",
+   "ja": "はい、ここだけで大丈夫です。",
+   "ruby": "はい、ここだけで<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。",
+   "en": "Yes, just this one is fine.",
+   "cn": "可以，只滑这里就行。",
+   "ja_audio": "audio/2026-12-29/ja7.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en7.mp3?g=1798492008"
+  },
+  {
+   "speaker": "係員",
+   "ja": "では、券をポケットに入れて、そのままゲートを通ってください。",
+   "ruby": "では、<ruby>券<rt>けん</rt></ruby>をポケットに<ruby>入<rt>い</rt></ruby>れて、そのままゲートを<ruby>通<rt>とお</rt></ruby>ってください。",
+   "en": "Then put the ticket in your pocket and just go through the gate.",
+   "cn": "那请把票放进口袋，直接过闸机就行。",
+   "ja_audio": "audio/2026-12-29/ja8.mp3?g=1798492008",
+   "en_audio": "audio/2026-12-29/en8.mp3?g=1798492008"
+  }
+ ]
+}
