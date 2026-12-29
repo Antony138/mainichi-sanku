@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-30",
+ "scenario": {
+  "title_ja": "初心者のコースを聞く",
+  "title_cn": "问初学者去哪条雪道",
+  "desc": "雪少时开放的雪道不多，先问清楚哪里能滑、朋友在哪里练",
+  "tip": "平缓：「緩やか」；夜场：「ナイター」；停运：「運休」",
+  "learned_from": "italki 12/13"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "すみません、今日はどのコースが開いていますか。",
+   "ruby": "すみません、<ruby>今日<rt>きょう</rt></ruby>はどのコースが<ruby>開<rt>あ</rt></ruby>いていますか。",
+   "en": "Excuse me, which courses are open today?",
+   "cn": "不好意思，今天哪些雪道开着？",
+   "ja_audio": "audio/2026-12-30/ja1.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en1.mp3?g=1798578426"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "この地図で丸がついているコースです。",
+   "ruby": "この<ruby>地図<rt>ちず</rt></ruby>で<ruby>丸<rt>まる</rt></ruby>がついているコースです。",
+   "en": "The ones with a circle on this map.",
+   "cn": "这张地图上画了圈的就是。",
+   "ja_audio": "audio/2026-12-30/ja2.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en2.mp3?g=1798578426"
+  },
+  {
+   "speaker": "自分",
+   "ja": "友達は初めてなんですが、どこで練習すればいいですか。",
+   "ruby": "<ruby>友達<rt>ともだち</rt></ruby>は<ruby>初<rt>はじ</rt></ruby>めてなんですが、どこで<ruby>練習<rt>れんしゅう</rt></ruby>すればいいですか。",
+   "en": "It's my friends' first time. Where should they practice?",
+   "cn": "朋友是第一次滑，在哪里练习好？",
+   "ja_audio": "audio/2026-12-30/ja3.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en3.mp3?g=1798578426"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "目の前のコースが広くて、緩やかですよ。",
+   "ruby": "<ruby>目<rt>め</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>のコースが<ruby>広<rt>ひろ</rt></ruby>くて、<ruby>緩<rt>ゆる</rt></ruby>やかですよ。",
+   "en": "The course right in front of us is wide and gentle.",
+   "cn": "眼前这条雪道又宽又平缓。",
+   "ja_audio": "audio/2026-12-30/ja4.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en4.mp3?g=1798578426"
+  },
+  {
+   "speaker": "自分",
+   "ja": "どのリフトに乗ればいいですか。",
+   "ruby": "どのリフトに<ruby>乗<rt>の</rt></ruby>ればいいですか。",
+   "en": "Which lift should we take?",
+   "cn": "该坐哪条缆车？",
+   "ja_audio": "audio/2026-12-30/ja5.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en5.mp3?g=1798578426"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "あの二人乗りのリフトです。降りるとき、気をつけてください。",
+   "ruby": "あの<ruby>二人乗<rt>ふたりの</rt></ruby>りのリフトです。<ruby>降<rt>お</rt></ruby>りるとき、<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "en": "That two-seater over there. Be careful when you get off.",
+   "cn": "那边的双人缆车。下来时请小心。",
+   "ja_audio": "audio/2026-12-30/ja6.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en6.mp3?g=1798578426"
+  },
+  {
+   "speaker": "自分",
+   "ja": "リフトは何時まで動いていますか。",
+   "ruby": "リフトは<ruby>何時<rt>なんじ</rt></ruby>まで<ruby>動<rt>うご</rt></ruby>いていますか。",
+   "en": "Until what time does the lift run?",
+   "cn": "缆车开到几点？",
+   "ja_audio": "audio/2026-12-30/ja7.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en7.mp3?g=1798578426"
+  },
+  {
+   "speaker": "スタッフ",
+   "ja": "昼は五時までです。そのあと、ナイターもありますよ。",
+   "ruby": "<ruby>昼<rt>ひる</rt></ruby>は<ruby>五時<rt>ごじ</rt></ruby>までです。そのあと、ナイターもありますよ。",
+   "en": "Until five for daytime. After that there's night skiing too.",
+   "cn": "白天到五点。之后还有夜场。",
+   "ja_audio": "audio/2026-12-30/ja8.mp3?g=1798578426",
+   "en_audio": "audio/2026-12-30/en8.mp3?g=1798578426"
+  }
+ ]
+}
