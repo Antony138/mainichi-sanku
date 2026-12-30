@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-31",
+ "scenario": {
+  "title_ja": "友達がけがをした",
+  "title_cn": "朋友受伤了，找人帮忙",
+  "desc": "朋友摔倒站不起来，找最近的雪场工作人员",
+  "tip": "「どうすればいいですか」问怎么办；「何をすればいいですか」问自己要做哪件事",
+  "learned_from": "italki 12/13"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "すみません！友達が転んで、足をけがしたんですが、どうすればいいですか。",
+   "ruby": "すみません！<ruby>友達<rt>ともだち</rt></ruby>が<ruby>転<rt>ころ</rt></ruby>んで、<ruby>足<rt>あし</rt></ruby>をけがしたんですが、どうすればいいですか。",
+   "en": "Excuse me! My friend fell and hurt their leg. What should we do?",
+   "cn": "不好意思！我朋友摔倒伤了腿，该怎么办？",
+   "ja_audio": "audio/2026-12-31/ja1.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en1.mp3?g=1798664857"
+  },
+  {
+   "speaker": "係員",
+   "ja": "今、どこにいますか。",
+   "ruby": "<ruby>今<rt>いま</rt></ruby>、どこにいますか。",
+   "en": "Where are they now?",
+   "cn": "现在人在哪里？",
+   "ja_audio": "audio/2026-12-31/ja2.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en2.mp3?g=1798664857"
+  },
+  {
+   "speaker": "自分",
+   "ja": "あのリフトの下です。赤いウェアを着ています。",
+   "ruby": "あのリフトの<ruby>下<rt>した</rt></ruby>です。<ruby>赤<rt>あか</rt></ruby>いウェアを<ruby>着<rt>き</rt></ruby>ています。",
+   "en": "Under that lift, in red ski wear.",
+   "cn": "在那条缆车下面，穿红色滑雪服。",
+   "ja_audio": "audio/2026-12-31/ja3.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en3.mp3?g=1798664857"
+  },
+  {
+   "speaker": "係員",
+   "ja": "立てますか。",
+   "ruby": "<ruby>立<rt>た</rt></ruby>てますか。",
+   "en": "Can they stand?",
+   "cn": "能站起来吗？",
+   "ja_audio": "audio/2026-12-31/ja4.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en4.mp3?g=1798664857"
+  },
+  {
+   "speaker": "自分",
+   "ja": "いいえ、痛くて立てません。",
+   "ruby": "いいえ、<ruby>痛<rt>いた</rt></ruby>くて<ruby>立<rt>た</rt></ruby>てません。",
+   "en": "No, it hurts too much to stand.",
+   "cn": "不能，疼得站不起来。",
+   "ja_audio": "audio/2026-12-31/ja5.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en5.mp3?g=1798664857"
+  },
+  {
+   "speaker": "係員",
+   "ja": "分かりました。すぐパトロールを呼びます。",
+   "ruby": "<ruby>分<rt>わ</rt></ruby>かりました。すぐパトロールを<ruby>呼<rt>よ</rt></ruby>びます。",
+   "en": "Understood. I'll call the ski patrol right away.",
+   "cn": "知道了，我马上叫巡逻队。",
+   "ja_audio": "audio/2026-12-31/ja6.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en6.mp3?g=1798664857"
+  },
+  {
+   "speaker": "自分",
+   "ja": "ありがとうございます。私は何をすればいいですか。",
+   "ruby": "ありがとうございます。<ruby>私<rt>わたし</rt></ruby>は<ruby>何<rt>なに</rt></ruby>をすればいいですか。",
+   "en": "Thank you. What should I do?",
+   "cn": "谢谢。我要做什么？",
+   "ja_audio": "audio/2026-12-31/ja7.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en7.mp3?g=1798664857"
+  },
+  {
+   "speaker": "係員",
+   "ja": "お友達の少し上に、板をバツの形に立てて、そこで待っていてください。",
+   "ruby": "お<ruby>友達<rt>ともだち</rt></ruby>の<ruby>少<rt>すこ</rt></ruby>し<ruby>上<rt>うえ</rt></ruby>に、<ruby>板<rt>いた</rt></ruby>をバツの<ruby>形<rt>かたち</rt></ruby>に<ruby>立<rt>た</rt></ruby>てて、そこで<ruby>待<rt>ま</rt></ruby>っていてください。",
+   "en": "Stand the skis in an X a little uphill of your friend and wait there.",
+   "cn": "把雪板在朋友上方一点的地方交叉立成 ×，在那里等着。",
+   "ja_audio": "audio/2026-12-31/ja8.mp3?g=1798664857",
+   "en_audio": "audio/2026-12-31/en8.mp3?g=1798664857"
+  }
+ ]
+}
