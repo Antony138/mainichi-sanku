@@ -1,0 +1,84 @@
+{
+ "date": "2027-01-01",
+ "scenario": {
+  "title_ja": "チェックアウトして荷物を預ける",
+  "title_cn": "退房后寄存行李",
+  "desc": "早上退房，行李先留在民宿，滑完回来拿，再去坐巴士",
+  "tip": "寄存：「荷物を預ける」；「〜てもいいですか」= 可以……吗",
+  "learned_from": "italki 12/13"
+ },
+ "lines": [
+  {
+   "speaker": "自分",
+   "ja": "おはようございます。チェックアウトをお願いします。",
+   "ruby": "おはようございます。チェックアウトをお<ruby>願<rt>ねが</rt></ruby>いします。",
+   "en": "Good morning. I'd like to check out.",
+   "cn": "早上好，我要退房。",
+   "ja_audio": "audio/2027-01-01/ja1.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en1.mp3?g=1798751210"
+  },
+  {
+   "speaker": "宿",
+   "ja": "はい、ありがとうございました。今日も滑りますか。",
+   "ruby": "はい、ありがとうございました。<ruby>今日<rt>きょう</rt></ruby>も<ruby>滑<rt>すべ</rt></ruby>りますか。",
+   "en": "Certainly, thank you for staying. Are you skiing today too?",
+   "cn": "好的，谢谢入住。今天还滑吗？",
+   "ja_audio": "audio/2027-01-01/ja2.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en2.mp3?g=1798751210"
+  },
+  {
+   "speaker": "自分",
+   "ja": "はい。三時ごろまで滑りたいんですが、荷物を預けてもいいですか。",
+   "ruby": "はい。<ruby>三時<rt>さんじ</rt></ruby>ごろまで<ruby>滑<rt>すべ</rt></ruby>りたいんですが、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預<rt>あず</rt></ruby>けてもいいですか。",
+   "en": "Yes. We'd like to ski until around three. May we leave our luggage here?",
+   "cn": "滑。我们想滑到三点左右，行李可以寄存吗？",
+   "ja_audio": "audio/2027-01-01/ja3.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en3.mp3?g=1798751210"
+  },
+  {
+   "speaker": "宿",
+   "ja": "いいですよ。玄関の横に置いてください。",
+   "ruby": "いいですよ。<ruby>玄関<rt>げんかん</rt></ruby>の<ruby>横<rt>よこ</rt></ruby>に<ruby>置<rt>お</rt></ruby>いてください。",
+   "en": "Sure. Please leave it beside the entrance.",
+   "cn": "可以，请放在玄关旁边。",
+   "ja_audio": "audio/2027-01-01/ja4.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en4.mp3?g=1798751210"
+  },
+  {
+   "speaker": "自分",
+   "ja": "戻ってから、どこで着替えればいいですか。",
+   "ruby": "<ruby>戻<rt>もど</rt></ruby>ってから、どこで<ruby>着替<rt>きが</rt></ruby>えればいいですか。",
+   "en": "Where should we change when we come back?",
+   "cn": "回来以后在哪里换衣服好？",
+   "ja_audio": "audio/2027-01-01/ja5.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en5.mp3?g=1798751210"
+  },
+  {
+   "speaker": "宿",
+   "ja": "一階の部屋を使ってください。帰りはバスですか。",
+   "ruby": "<ruby>一階<rt>いっかい</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってください。<ruby>帰<rt>かえ</rt></ruby>りはバスですか。",
+   "en": "Please use the room on the first floor. Are you going home by bus?",
+   "cn": "请用一楼的房间。回去坐巴士吗？",
+   "ja_audio": "audio/2027-01-01/ja6.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en6.mp3?g=1798751210"
+  },
+  {
+   "speaker": "自分",
+   "ja": "はい、四時半のバスです。ここを何時に出ればいいですか。",
+   "ruby": "はい、<ruby>四時半<rt>よじはん</rt></ruby>のバスです。ここを<ruby>何時<rt>なんじ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ればいいですか。",
+   "en": "Yes, the 4:30 bus. What time should we leave here?",
+   "cn": "对，四点半的巴士。几点从这里出发好？",
+   "ja_audio": "audio/2027-01-01/ja7.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en7.mp3?g=1798751210"
+  },
+  {
+   "speaker": "宿",
+   "ja": "歩いて五分ぐらいですから、四時十五分に出れば大丈夫ですよ。",
+   "ruby": "<ruby>歩<rt>ある</rt></ruby>いて<ruby>五分<rt>ごふん</rt></ruby>ぐらいですから、<ruby>四時十五分<rt>よじじゅうごふん</rt></ruby>に<ruby>出<rt>で</rt></ruby>れば<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。",
+   "en": "It's about a five-minute walk to the stop, so if you leave at 4:15 you'll be fine.",
+   "cn": "走到车站五分钟左右，四点十五分出发就没问题。",
+   "ja_audio": "audio/2027-01-01/ja8.mp3?g=1798751210",
+   "en_audio": "audio/2027-01-01/en8.mp3?g=1798751210"
+  }
+ ]
+}
