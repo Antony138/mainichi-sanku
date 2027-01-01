@@ -1,0 +1,65 @@
+{
+ "date": "2027-01-02",
+ "scenario": {
+  "title_ja": "会議の日程調整",
+  "title_cn": "协调会议时间",
+  "desc": "要约同事开一个三十分钟的会，对方那个时间有安排，于是另约时间并订会议室",
+  "tip": "问别人有没有空：「ご都合はいかがですか」；自己不方便：「その時間は別の予定が入っています」"
+ },
+ "lines": [
+  {
+   "speaker": "同僚A",
+   "ja": "来週の打ち合わせですが、火曜の午後はご都合いかがですか。",
+   "ruby": "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせですが、<ruby>火曜<rt>かよう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>はご<ruby>都合<rt>つごう</rt></ruby>いかがですか。",
+   "en": "About next week's meeting, how does Tuesday afternoon work for you?",
+   "cn": "下周的会，周二下午您方便吗？",
+   "ja_audio": "audio/2027-01-02/ja1.mp3?g=1798837611",
+   "en_audio": "audio/2027-01-02/en1.mp3?g=1798837611"
+  },
+  {
+   "speaker": "同僚B",
+   "ja": "すみません、その時間は別の予定が入っています。",
+   "ruby": "すみません、その<ruby>時間<rt>じかん</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っています。",
+   "en": "Sorry, I already have something else scheduled then.",
+   "cn": "不好意思，那个时间我有别的安排。",
+   "ja_audio": "audio/2027-01-02/ja2.mp3?g=1798837611",
+   "en_audio": "audio/2027-01-02/en2.mp3?g=1798837611"
+  },
+  {
+   "speaker": "同僚A",
+   "ja": "では、水曜の十時からはどうでしょう。",
+   "ruby": "では、<ruby>水曜<rt>すいよう</rt></ruby>の<ruby>十時<rt>じゅうじ</rt></ruby>からはどうでしょう。",
+   "en": "Then how about Wednesday from ten?",
+   "cn": "那周三十点开始怎么样？",
+   "ja_audio": "audio/2027-01-02/ja3.mp3?g=1798837611",
+   "en_audio": "audio/2027-01-02/en3.mp3?g=1798837611"
+  },
+  {
+   "speaker": "同僚B",
+   "ja": "水曜なら大丈夫です。三十分くらいですか。",
+   "ruby": "<ruby>水曜<rt>すいよう</rt></ruby>なら<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。<ruby>三十分<rt>さんじゅっぷん</rt></ruby>くらいですか。",
+   "en": "Wednesday works. About thirty minutes?",
+   "cn": "周三可以。大概三十分钟吗？",
+   "ja_audio": "audio/2027-01-02/ja4.mp3?g=1798837611",
+   "en_audio": "audio/2027-01-02/en4.mp3?g=1798837611"
+  },
+  {
+   "speaker": "同僚A",
+   "ja": "はい、三十分で終わると思います。会議室を予約しておきますね。",
+   "ruby": "はい、<ruby>三十分<rt>さんじゅっぷん</rt></ruby>で<ruby>終<rt>お</rt></ruby>わると<ruby>思<rt>おも</rt></ruby>います。<ruby>会議室<rt>かいぎしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>しておきますね。",
+   "en": "Yes, I think thirty minutes will do. I'll book a meeting room.",
+   "cn": "对，三十分钟应该够。我去订会议室。",
+   "ja_audio": "audio/2027-01-02/ja5.mp3?g=1798837611",
+   "en_audio": "audio/2027-01-02/en5.mp3?g=1798837611"
+  },
+  {
+   "speaker": "同僚B",
+   "ja": "ありがとうございます。招待を送っていただけますか。",
+   "ruby": "ありがとうございます。<ruby>招待<rt>しょうたい</rt></ruby>を<ruby>送<rt>おく</rt></ruby>っていただけますか。",
+   "en": "Thank you. Could you send me an invite?",
+   "cn": "谢谢。能发个会议邀请给我吗？",
+   "ja_audio": "audio/2027-01-02/ja6.mp3?g=1798837611",
+   "en_audio": "audio/2027-01-02/en6.mp3?g=1798837611"
+  }
+ ]
+}
